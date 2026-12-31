@@ -203,3 +203,83 @@ figcaption{padding-top:10px;font-size:.875rem}
 }
 @media (max-width:560px){.lead-form{grid-template-columns:minmax(0,1fr)}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+
+/* Migas, guías y herramientas */
+.migas{padding-top:26px;font-size:.9375rem}
+.migas ol{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px}
+.migas li+li::before{content:"/";margin-right:10px;opacity:.6}
+.migas a{display:inline-block;padding-block:4px;text-underline-offset:5px;text-decoration-thickness:1px}
+.migas+.intro{padding-top:clamp(28px,3.4vw,56px)}
+.guia{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:0 24px;padding-block:clamp(40px,5vw,80px) var(--aire)}
+.guia>*{grid-column:4/11}
+.guia .g-foto{grid-column:1/-1;margin-block:clamp(40px,5vw,80px)}
+.guia .g-foto img{max-height:78svh;object-fit:cover}
+.guia h2{font-size:clamp(1.7rem,2.9vw,2.7rem);line-height:1.15;margin:clamp(48px,5vw,80px) 0 20px}
+.guia h2:first-child{margin-top:0}
+.guia p{font-size:1.125rem;line-height:1.7}
+.guia p+p,.guia ul+p,.guia .tabla+p{margin-top:1.1em}
+.guia ul,.guia ol{margin-top:1em;display:grid;gap:12px}
+.guia ul li,.guia ol li{padding-left:26px;position:relative;max-width:62ch;font-size:1.125rem;line-height:1.6}
+.guia ul li::before{content:"";position:absolute;left:0;top:.6em;width:9px;height:9px;background:var(--cobre)}
+.guia ol{counter-reset:g}.guia ol li{padding-left:40px;counter-increment:g}
+.guia ol li::before{content:counter(g);position:absolute;left:0;font:500 1.125rem/1.6 var(--titulo)}
+.tabla{overflow-x:auto;margin-top:28px}
+.tabla table{width:100%;border-collapse:collapse}
+.tabla :is(th,td){padding:16px 20px 16px 0;border-top:1px solid var(--linea);text-align:left;vertical-align:top}
+.tabla th{font-weight:600}
+.tabla td:last-child{font-variant-numeric:tabular-nums}
+.dosherr{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.dosherr a{display:flex;flex-direction:column;justify-content:space-between;gap:clamp(56px,8vw,130px);padding:clamp(28px,3.6vw,60px);text-decoration:none;background:var(--hueso)}
+.dosherr a+a{background:var(--arena)}
+.dosherr h2,.dosherr h3{font:300 clamp(1.8rem,3.4vw,3.2rem)/1.1 var(--titulo);letter-spacing:-.02em}
+.dosherr p{margin-top:16px}
+.dosherr svg{transition:transform .45s cubic-bezier(.2,.7,.1,1)}
+.dosherr a:hover svg{transform:translateX(14px)}
+.cotiza{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:6px;align-items:start;padding-bottom:var(--aire)}
+.cotiza .lead-form{align-content:start}
+.lead-form fieldset{grid-column:1/-1;border:0;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 28px}
+.lead-form legend{padding:0 0 8px;font:400 1.25rem/1.3 var(--titulo)}
+.lead-form label.check{display:flex;align-items:center;gap:14px;min-height:48px;font-weight:400;font-size:1.0625rem;border-bottom:1px solid var(--linea);cursor:pointer}
+.lead-form .check input{width:20px;height:20px;min-height:0;margin:0;accent-color:var(--verde);flex:none}
+.lead-form .cant{display:flex;align-items:center;justify-content:space-between;gap:12px;border-bottom:1px solid var(--linea)}
+.lead-form .cant label{font-weight:400;font-size:1.0625rem}
+.lead-form .cant input{width:64px;border:0;text-align:right}
+.estimado{position:sticky;top:82px;padding:clamp(26px,3.4vw,56px);background:var(--verde);color:#fff}
+.estimado output{display:block;margin:12px 0 28px;font:300 clamp(1.8rem,3vw,2.9rem)/1.15 var(--titulo);letter-spacing:-.02em;text-wrap:balance}
+.estimado li{display:flex;justify-content:space-between;gap:20px;padding-block:12px;border-top:1px solid rgba(255,255,255,.4)}
+.estimado li span:last-child{text-align:right;font-variant-numeric:tabular-nums}
+.estimado ul+p{margin-top:24px}
+.test{padding-bottom:var(--aire)}
+.test fieldset{border:0;margin:0;padding:0;min-width:0}
+.test legend{padding:0 0 clamp(24px,3vw,44px);font:300 clamp(1.7rem,3.6vw,3.3rem)/1.12 var(--titulo);letter-spacing:-.02em;outline:0;text-wrap:balance}
+.test .ops{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+.test .fotos{grid-template-columns:repeat(4,minmax(0,1fr))}
+.test .ops label{position:relative;display:flex;align-items:center;gap:16px;min-height:84px;padding:20px 26px;background:var(--hueso);cursor:pointer;font-size:1.0625rem;line-height:1.4}
+.test .ops input{width:20px;height:20px;margin:0;accent-color:var(--verde);flex:none}
+.test .ops label:hover{background:#f7f8f3}
+.test .ops label:has(input:checked){background:var(--verde);color:#fff}
+.test .ops label:has(input:focus-visible){outline:2px solid var(--tinta);outline-offset:3px;z-index:1}
+.test .fotos label{padding:0;flex-direction:column;align-items:stretch;gap:0}
+.test .fotos img{aspect-ratio:.8;object-fit:cover}
+.test .fotos span{padding:18px 20px 18px 54px}
+.test .fotos input{position:absolute;left:20px;bottom:21px}
+.test .pasar{display:flex;align-items:center;gap:28px;margin-top:36px}
+.test .pasar button.enlace{background:none;border:0;font:600 1rem/1.4 var(--texto);color:inherit;cursor:pointer}
+#progreso{margin-left:auto;font-family:var(--titulo)}
+.resultado h2{outline:0;font-size:clamp(2.8rem,8vw,7.5rem)}
+.resultado .galeria figure{aspect-ratio:1.35}
+[hidden]{display:none!important}
+@media (min-width:901px){.solo-movil{display:none}}
+@media (max-width:900px){
+  .guia>*{grid-column:1/-1}
+  .dosherr,.cotiza{grid-template-columns:minmax(0,1fr)}
+  .estimado{order:-1;top:76px;z-index:20;display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:0 16px;padding:14px 20px}
+  .estimado output{margin:0;font-size:1.35rem;font-weight:400}
+  .estimado ul,.estimado ul+p{display:none}
+  .test .fotos{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:560px){
+  .test .ops:not(.fotos),.lead-form fieldset{grid-template-columns:minmax(0,1fr)}
+  .test .ops label{padding:16px 18px;min-height:64px}
+  .test .fotos label{padding:0}.test .fotos span{padding:14px 10px 14px 42px;font-size:1rem}.test .fotos input{left:12px;bottom:17px}
+}

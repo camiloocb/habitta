@@ -31,7 +31,7 @@ document.querySelectorAll('[data-lead]').forEach(a => a.addEventListener('click'
   track('contacto_clic', { origen: a.dataset.lead, pagina: location.pathname })));
 
 // Formulario: arma el mensaje y abre WhatsApp
-document.querySelectorAll('.lead-form').forEach(form => form.addEventListener('submit', e => {
+document.querySelectorAll('.lead-form:not([id])').forEach(form => form.addEventListener('submit', e => {
   e.preventDefault();
   const v = name => (form.elements[name].value || '').trim();
   const lines = [
