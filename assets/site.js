@@ -26,16 +26,6 @@ document.getElementById('openMenu').addEventListener('click', () => setMenu(true
 document.getElementById('closeMenu').addEventListener('click', () => setMenu(false));
 document.addEventListener('keydown', e => { if (e.key === 'Escape') setMenu(false); });
 
-// Preguntas frecuentes
-document.querySelectorAll('.accordion-toggle').forEach(btn => {
-  btn.setAttribute('aria-expanded', 'false');
-  btn.addEventListener('click', () => {
-    const open = btn.nextElementSibling.classList.toggle('active');
-    btn.setAttribute('aria-expanded', String(open));
-    btn.querySelector('i').classList.toggle('rotate-180', open);
-  });
-});
-
 // Clics en WhatsApp y teléfono
 document.querySelectorAll('[data-lead]').forEach(a => a.addEventListener('click', () =>
   track('contacto_clic', { origen: a.dataset.lead, pagina: location.pathname })));
@@ -59,7 +49,7 @@ document.querySelectorAll('.lead-form').forEach(form => form.addEventListener('s
   status.textContent = 'Falta un paso: envía el mensaje en WhatsApp. ¿No se abrió? ';
   const link = document.createElement('a');
   link.href = url; link.target = '_blank'; link.rel = 'noopener';
-  link.className = 'underline font-bold'; link.textContent = 'Ábrelo aquí';
+  link.textContent = 'Ábrelo aquí';
   status.append(link);
   window.open(url, '_blank', 'noopener');
 }));
