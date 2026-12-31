@@ -1,5 +1,5 @@
-// Pega aquí el ID de Google Analytics 4 (G-XXXXXXXXXX) para empezar a medir visitas y leads.
-const GA_ID = '';
+// Google Analytics 4. Solo mide el sitio real, no las vistas previas ni las pruebas locales.
+const GA_ID = location.hostname === 'www.habitta.com.co' ? 'G-9G1SBELP31' : '';
 const WHATSAPP = '573123033863';
 
 if (GA_ID) {
@@ -10,7 +10,7 @@ if (GA_ID) {
   window.dataLayer = window.dataLayer || [];
   window.gtag = function () { window.dataLayer.push(arguments); };
   gtag('js', new Date());
-  gtag('config', GA_ID);
+  gtag('config', GA_ID, { allow_google_signals: false, allow_ad_personalization_signals: false });
 }
 const track = (name, params) => { if (window.gtag) gtag('event', name, params); };
 
