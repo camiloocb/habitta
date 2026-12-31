@@ -1,91 +1,102 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es-CO">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Servicio experto de diseño interior y arquitectura funcional en Colombia por Habitta. Co-creamos planos y conceptos para espacios con alma, funcionales y estéticos.">
-    <meta name="keywords" content="Diseño interior Colombia, arquitectura funcional Colombia, planificación de espacios, diseño de apartamentos Bogotá, diseño de oficinas Medellín, consultoría diseño interior, planos arquitectónicos, interiorismo funcional, conceptualización de espacios, diseño con propósito, Habitta diseño">
-    <title>Diseño Interior y Arquitectura Funcional: Creamos la Esencia de Tu Espacio en Colombia | Habitta</title>
-    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Diseño Interior de Apartamentos y Oficinas en Bogotá | Habitta</title>
+    <meta name="description" content="Diseño interior en Bogotá y la Sabana: distribución, planos, materiales y renders 3D para ver tu espacio antes de construirlo. Cotiza tu diseño.">
+    <link rel="canonical" href="https://www.habitta.com.co/diseno-interior.html">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "HomeAndConstructionBusiness", "@id": "https://www.habitta.com.co/#habitta", "name": "Habitta", "url": "https://www.habitta.com.co/", "telephone": "+573123033863", "description": "Diseño interior, remodelación y acabados en Bogotá y la Sabana.", "areaServed": [{"@type": "City", "name": "Bogotá"}, {"@type": "AdministrativeArea", "name": "Cundinamarca"}], "parentOrganization": {"@type": "Organization", "name": "High Insight SAS"}}, {"@type": "Service", "name": "Diseño interior", "serviceType": "Diseño interior", "url": "https://www.habitta.com.co/diseno-interior.html", "provider": {"@id": "https://www.habitta.com.co/#habitta"}, "areaServed": [{"@type": "City", "name": "Bogotá"}, {"@type": "AdministrativeArea", "name": "Cundinamarca"}]}]}</script>
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_CO">
+    <meta property="og:site_name" content="Habitta">
+    <meta property="og:title" content="Diseño Interior de Apartamentos y Oficinas en Bogotá | Habitta">
+    <meta property="og:description" content="Diseño interior en Bogotá y la Sabana: distribución, planos, materiales y renders 3D para ver tu espacio antes de construirlo. Cotiza tu diseño.">
+    <meta property="og:url" content="https://www.habitta.com.co/diseno-interior.html">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&amp;fit=crop&amp;w=1200&amp;h=630&amp;q=80">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&amp;family=Playfair+Display:wght@600;700&amp;display=swap">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/tailwind.css">
     <style>
-        @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap');
-        
+
         body {
             font-family: 'Montserrat', sans-serif;
         }
-        
+
         .heading-font {
             font-family: 'Playfair Display', serif;
         }
-        
+
         .hero-overlay {
             background: rgba(0, 0, 0, 0.3);
             background: linear-gradient(90deg, rgba(0, 0, 0, 0.5) 0%, rgba(0, 0, 0, 0.2) 100%);
         }
-        
+
         .text-olive {
-            color: #6b8e23;
+            color: #5a7a1e;
         }
-        
+
         .bg-olive {
-            background-color: #6b8e23;
-        }
-        
-        .border-olive {
-            border-color: #6b8e23;
-        }
-        
-        .hover-bg-olive:hover {
             background-color: #5a7a1e;
         }
-        
+
+        .border-olive {
+            border-color: #5a7a1e;
+        }
+
+        .hover-bg-olive:hover {
+            background-color: #4a6518;
+        }
+
         .text-terracota {
-            color: #e2725b;
+            color: #b9523b;
         }
-        
+
         .bg-terracota {
-            background-color: #e2725b;
+            background-color: #b9523b;
         }
-        
+
         .hover-bg-terracota:hover {
-            background-color: #d1624b;
+            background-color: #9f4430;
         }
-        
+
         .text-taupe {
             color: #b8a99a;
         }
-        
+
         .bg-taupe {
             background-color: #b8a99a;
         }
-        
+
         .service-card:hover {
             transform: translateY(-5px);
             box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
         }
-        
+
         .service-card {
             transition: all 0.3s ease;
         }
-        
+
         .menu-open {
             transform: translateX(0);
         }
-        
+
         .menu-closed {
             transform: translateX(100%);
         }
-        
+
         .transition-slow {
             transition: all 0.5s ease;
         }
-        
+
         .process-step {
             position: relative;
             padding-left: 3rem;
         }
-        
+
         .process-step:before {
             content: "";
             position: absolute;
@@ -93,9 +104,9 @@
             top: 0;
             width: 2px;
             height: 100%;
-            background-color: #6b8e23;
+            background-color: #5a7a1e;
         }
-        
+
         .process-step:after {
             content: "";
             position: absolute;
@@ -104,40 +115,36 @@
             width: 16px;
             height: 16px;
             border-radius: 50%;
-            background-color: #6b8e23;
+            background-color: #5a7a1e;
         }
-        
+
         .project-card {
             transition: all 0.3s ease;
         }
-        
+
         .project-card:hover {
             transform: scale(1.02);
             box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
         }
     </style>
+    <link rel="stylesheet" href="assets/site.css">
 </head>
 <body class="bg-white text-gray-800">
     <!-- Mobile Menu -->
-    <div id="mobileMenu" class="fixed inset-0 z-50 bg-white w-full h-full menu-closed transition-slow">
+    <div id="mobileMenu" class="fixed inset-0 z-50 bg-white w-full h-full menu-closed transition-slow" aria-hidden="true">
         <div class="container mx-auto px-6 py-8">
             <div class="flex justify-between items-center mb-12">
-                <img src="https://via.placeholder.com/150x50?text=Habitta" alt="Habitta Logo" class="h-10">
-                <button id="closeMenu" class="text-gray-800 text-2xl">
-                    <i class="fas fa-times"></i>
-                </button>
+                <span class="heading-font text-2xl font-bold text-gray-900">Habitta<span class="text-terracota">.</span></span>
+                <button id="closeMenu" class="text-gray-800 text-2xl" aria-label="Cerrar menú"><i class="fas fa-times"></i></button>
             </div>
             <nav class="flex flex-col space-y-6">
                 <a href="index.html" class="text-gray-800 text-xl font-medium">Inicio</a>
+                <a href="servicios.html" class="text-gray-800 text-xl font-medium">Servicios</a>
+                <a href="estilos.html" class="text-gray-800 text-xl font-medium">Estilos</a>
                 <a href="nosotros.html" class="text-gray-800 text-xl font-medium">Nosotros</a>
-                <a href="servicios.html" class="text-olive text-xl font-medium">Servicios</a>
-                <a href="proyectos.html" class="text-gray-800 text-xl font-medium">Proyectos</a>
-                <a href="blog.html" class="text-gray-800 text-xl font-medium">Blog</a>
                 <a href="contacto.html" class="text-gray-800 text-xl font-medium">Contacto</a>
             </nav>
-            <div class="mt-12">
-                <a href="contacto.html" class="inline-block bg-olive text-white px-6 py-3 rounded-full font-medium hover-bg-olive">Contacto</a>
-            </div>
+            <a href="https://wa.me/573123033863?text=Hola%20Habitta%2C%20quiero%20cotizar%20un%20proyecto." data-lead="menu" class="mt-12 inline-block bg-olive text-white px-6 py-3 rounded-full font-medium hover-bg-olive">Cotizar por WhatsApp</a>
         </div>
     </div>
 
@@ -145,26 +152,16 @@
     <header class="sticky top-0 z-40 bg-white shadow-sm">
         <div class="container mx-auto px-6 py-4">
             <div class="flex justify-between items-center">
-                <a href="index.html" class="flex items-center">
-                    <img src="https://via.placeholder.com/150x50?text=Habitta" alt="Habitta Logo" class="h-10">
-                </a>
-                
+                <a href="index.html" aria-label="Habitta, inicio"><span class="heading-font text-2xl font-bold text-gray-900">Habitta<span class="text-terracota">.</span></span></a>
                 <nav class="hidden md:flex space-x-8">
                     <a href="index.html" class="text-gray-800 hover:text-olive transition">Inicio</a>
+                    <a href="servicios.html" class="text-gray-800 hover:text-olive transition">Servicios</a>
+                    <a href="estilos.html" class="text-gray-800 hover:text-olive transition">Estilos</a>
                     <a href="nosotros.html" class="text-gray-800 hover:text-olive transition">Nosotros</a>
-                    <a href="servicios.html" class="text-olive font-medium">Servicios</a>
-                    <a href="proyectos.html" class="text-gray-800 hover:text-olive transition">Proyectos</a>
-                    <a href="blog.html" class="text-gray-800 hover:text-olive transition">Blog</a>
                     <a href="contacto.html" class="text-gray-800 hover:text-olive transition">Contacto</a>
                 </nav>
-                
-                <div class="hidden md:block">
-                    <a href="contacto.html" class="bg-olive text-white px-6 py-2 rounded-full font-medium hover-bg-olive transition">Contacto</a>
-                </div>
-                
-                <button id="openMenu" class="md:hidden text-gray-800 text-xl">
-                    <i class="fas fa-bars"></i>
-                </button>
+                <a href="https://wa.me/573123033863?text=Hola%20Habitta%2C%20quiero%20cotizar%20un%20proyecto." data-lead="header" class="hidden md:inline-block bg-olive text-white px-6 py-2 rounded-full font-medium hover-bg-olive transition">Cotizar</a>
+                <button id="openMenu" class="md:hidden text-gray-800 text-xl" aria-label="Abrir menú"><i class="fas fa-bars"></i></button>
             </div>
         </div>
     </header>
@@ -172,17 +169,17 @@
     <!-- Hero Section -->
     <section class="relative h-auto md:h-screen flex items-center">
         <div class="absolute inset-0 hero-overlay z-10"></div>
-        <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1700&q=80" 
-             alt="Diseño Interior y Arquitectura Funcional" 
+        <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&amp;fit=crop&amp;w=1400&amp;q=70"
+             alt="Diseño Interior y Arquitectura Funcional"
              class="absolute inset-0 w-full h-full object-cover">
-        
+
         <div class="container mx-auto px-6 relative z-20 py-32 md:py-0">
             <div class="max-w-2xl">
                 <h1 class="heading-font text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6">
-                    Diseño Interior y Arquitectura Funcional
+                    Diseño interior de apartamentos y oficinas en Bogotá
                 </h1>
                 <p class="text-xl md:text-2xl text-white mb-8">
-                    Creamos la esencia de tu espacio en Colombia, fusionando tus sueños con nuestra experticia para diseñar un plan maestro que combine funcionalidad, estética y propósito.
+                    Creamos la esencia de tu espacio, fusionando tus sueños con nuestra experticia para diseñar un plan maestro que combine funcionalidad, estética y propósito.
                 </p>
                 <a href="#contacto" class="inline-block bg-olive text-white px-8 py-3 rounded-full font-medium hover-bg-olive transition text-lg">
                     Solicita tu Consulta de Diseño
@@ -202,7 +199,7 @@
                     Nuestro servicio de diseño interior y arquitectura funcional va más allá de la estética, creando espacios que mejoran tu calidad de vida y se adaptan perfectamente a tus necesidades.
                 </p>
             </div>
-            
+
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
                 <!-- Benefit 1 -->
                 <div class="bg-white p-8 rounded-xl shadow-sm hover:shadow-md transition">
@@ -214,7 +211,7 @@
                         Cada centímetro cuenta. Diseñamos distribuciones que maximizan el potencial de tu espacio, eliminando áreas muertas y creando flujos naturales de movimiento.
                     </p>
                 </div>
-                
+
                 <!-- Benefit 2 -->
                 <div class="bg-white p-8 rounded-xl shadow-sm hover:shadow-md transition">
                     <div class="bg-terracota text-white p-3 rounded-full w-14 h-14 flex items-center justify-center mb-6">
@@ -225,7 +222,7 @@
                         Entendemos tus rutinas y hábitos para crear espacios que funcionen para ti, no al revés. Desde cocinas ergonómicas hasta áreas de trabajo productivas.
                     </p>
                 </div>
-                
+
                 <!-- Benefit 3 -->
                 <div class="bg-white p-8 rounded-xl shadow-sm hover:shadow-md transition">
                     <div class="bg-taupe text-white p-3 rounded-full w-14 h-14 flex items-center justify-center mb-6">
@@ -236,7 +233,7 @@
                         Capturamos tu esencia en cada detalle. Seleccionamos colores, texturas y materiales que cuentan tu historia y crean ambientes que te representan.
                     </p>
                 </div>
-                
+
                 <!-- Benefit 4 -->
                 <div class="bg-white p-8 rounded-xl shadow-sm hover:shadow-md transition">
                     <div class="bg-olive text-white p-3 rounded-full w-14 h-14 flex items-center justify-center mb-6">
@@ -247,7 +244,7 @@
                         Un diseño bien planificado evita costosos errores y cambios durante la ejecución. Tomamos decisiones informadas que optimizan tu inversión.
                     </p>
                 </div>
-                
+
                 <!-- Benefit 5 -->
                 <div class="bg-white p-8 rounded-xl shadow-sm hover:shadow-md transition">
                     <div class="bg-terracota text-white p-3 rounded-full w-14 h-14 flex items-center justify-center mb-6">
@@ -258,7 +255,7 @@
                         Un diseño profesional no solo mejora tu vida diaria, sino que también aumenta el valor comercial de tu espacio, sea residencial o comercial.
                     </p>
                 </div>
-                
+
                 <!-- Benefit 6 -->
                 <div class="bg-white p-8 rounded-xl shadow-sm hover:shadow-md transition">
                     <div class="bg-taupe text-white p-3 rounded-full w-14 h-14 flex items-center justify-center mb-6">
@@ -281,10 +278,10 @@
                     De Tu Visión a la Realidad Tangible: Un Viaje de Diseño Colaborativo
                 </h2>
                 <p class="text-lg text-gray-600 max-w-3xl mx-auto">
-                    Nuestra metodología garantiza que cada etapa del proceso de diseño esté alineada con tus necesidades, presupuesto y estilo de vida.
+                    Cada etapa del diseño parte de tus necesidades, tu presupuesto y tu estilo de vida.
                 </p>
             </div>
-            
+
             <div class="max-w-4xl mx-auto">
                 <!-- Step 1 -->
                 <div class="process-step mb-12 pl-8">
@@ -301,7 +298,7 @@
                         </ul>
                     </div>
                 </div>
-                
+
                 <!-- Step 2 -->
                 <div class="process-step mb-12 pl-8">
                     <h3 class="heading-font text-2xl font-bold text-gray-800 mb-4">2. Conceptualización y Desarrollo Creativo</h3>
@@ -317,7 +314,7 @@
                         </ul>
                     </div>
                 </div>
-                
+
                 <!-- Step 3 -->
                 <div class="process-step mb-12 pl-8">
                     <h3 class="heading-font text-2xl font-bold text-gray-800 mb-4">3. Diseño Técnico y Planimetría Detallada</h3>
@@ -333,7 +330,7 @@
                         </ul>
                     </div>
                 </div>
-                
+
                 <!-- Step 4 -->
                 <div class="process-step mb-12 pl-8">
                     <h3 class="heading-font text-2xl font-bold text-gray-800 mb-4">4. Selección Estratégica de Acabados y Mobiliario</h3>
@@ -349,7 +346,7 @@
                         </ul>
                     </div>
                 </div>
-                
+
                 <!-- Step 5 -->
                 <div class="process-step mb-12 pl-8">
                     <h3 class="heading-font text-2xl font-bold text-gray-800 mb-4">5. Visualización Avanzada (Renders 3D)</h3>
@@ -365,7 +362,7 @@
                         </ul>
                     </div>
                 </div>
-                
+
                 <!-- Step 6 -->
                 <div class="process-step pl-8">
                     <h3 class="heading-font text-2xl font-bold text-gray-800 mb-4">6. Entrega de Proyecto y Siguientes Pasos</h3>
@@ -396,13 +393,13 @@
                     Adaptamos nuestro enfoque de diseño a cada tipo de espacio, manteniendo siempre nuestro compromiso con la funcionalidad, estética y propósito.
                 </p>
             </div>
-            
+
             <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
                 <!-- Residential -->
                 <div class="bg-white rounded-xl overflow-hidden shadow-md">
                     <div class="relative h-64">
-                        <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" 
-                             alt="Diseño Interior Residencial" 
+                        <img loading="lazy" src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&amp;fit=crop&amp;w=800&amp;q=70"
+                             alt="Diseño Interior Residencial"
                              class="w-full h-full object-cover">
                         <div class="absolute inset-0 bg-gradient-to-t from-black to-transparent opacity-70"></div>
                         <div class="absolute bottom-0 left-0 p-6">
@@ -431,17 +428,14 @@
                                 <span class="text-gray-700">Ampliaciones</span>
                             </div>
                         </div>
-                        <a href="proyectos-residenciales.html" class="inline-block border border-olive text-olive px-6 py-2 rounded-full font-medium hover:bg-olive hover:text-white transition">
-                            Ver Proyectos Residenciales
-                        </a>
                     </div>
                 </div>
-                
+
                 <!-- Commercial -->
                 <div class="bg-white rounded-xl overflow-hidden shadow-md">
                     <div class="relative h-64">
-                        <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" 
-                             alt="Diseño de Espacios Comerciales y Oficinas" 
+                        <img loading="lazy" src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&amp;fit=crop&amp;w=800&amp;q=70"
+                             alt="Diseño de Espacios Comerciales y Oficinas"
                              class="w-full h-full object-cover">
                         <div class="absolute inset-0 bg-gradient-to-t from-black to-transparent opacity-70"></div>
                         <div class="absolute bottom-0 left-0 p-6">
@@ -470,157 +464,6 @@
                                 <span class="text-gray-700">Espacios coworking</span>
                             </div>
                         </div>
-                        <a href="proyectos-comerciales.html" class="inline-block border border-olive text-olive px-6 py-2 rounded-full font-medium hover:bg-olive hover:text-white transition">
-                            Ver Proyectos Comerciales
-                        </a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Projects Gallery -->
-    <section class="py-16 md:py-24">
-        <div class="container mx-auto px-6">
-            <div class="text-center mb-16">
-                <h2 class="heading-font text-3xl md:text-4xl font-bold text-gray-800 mb-4">
-                    Inspírate: Ve Cómo el Diseño Inteligente Transforma Espacios
-                </h2>
-                <p class="text-lg text-gray-600 max-w-3xl mx-auto">
-                    Algunos de nuestros proyectos donde el diseño interior y la arquitectura funcional fueron protagonistas.
-                </p>
-            </div>
-            
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-                <!-- Project 1 -->
-                <div class="project-card bg-white rounded-xl overflow-hidden shadow-md">
-                    <div class="relative h-64">
-                        <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" 
-                             alt="Apartamento Moderno en Bogotá" 
-                             class="w-full h-full object-cover">
-                        <div class="absolute inset-0 bg-gradient-to-t from-black to-transparent opacity-70"></div>
-                        <div class="absolute bottom-0 left-0 p-4">
-                            <span class="bg-olive text-white text-xs px-2 py-1 rounded-full">Residencial</span>
-                        </div>
-                    </div>
-                    <div class="p-6">
-                        <h3 class="heading-font text-xl font-bold text-gray-800 mb-2">Apartamento Moderno en Bogotá</h3>
-                        <p class="text-gray-600 text-sm mb-4">
-                            Rediseño completo de un apartamento de 85m² para una pareja joven, optimizando el espacio y creando ambientes multifuncionales.
-                        </p>
-                        <a href="proyecto-apartamento-bogota.html" class="text-olive font-medium hover:underline">Ver proyecto completo →</a>
-                    </div>
-                </div>
-                
-                <!-- Project 2 -->
-                <div class="project-card bg-white rounded-xl overflow-hidden shadow-md">
-                    <div class="relative h-64">
-                        <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" 
-                             alt="Oficinas Corporativas en Medellín" 
-                             class="w-full h-full object-cover">
-                        <div class="absolute inset-0 bg-gradient-to-t from-black to-transparent opacity-70"></div>
-                        <div class="absolute bottom-0 left-0 p-4">
-                            <span class="bg-terracota text-white text-xs px-2 py-1 rounded-full">Comercial</span>
-                        </div>
-                    </div>
-                    <div class="p-6">
-                        <h3 class="heading-font text-xl font-bold text-gray-800 mb-2">Oficinas Corporativas en Medellín</h3>
-                        <p class="text-gray-600 text-sm mb-4">
-                            Diseño de 300m² para una empresa tecnológica, creando espacios colaborativos que reflejan su cultura innovadora.
-                        </p>
-                        <a href="proyecto-oficinas-medellin.html" class="text-olive font-medium hover:underline">Ver proyecto completo →</a>
-                    </div>
-                </div>
-                
-                <!-- Project 3 -->
-                <div class="project-card bg-white rounded-xl overflow-hidden shadow-md">
-                    <div class="relative h-64">
-                        <img src="https://images.unsplash.com/photo-1600121848594-d8644e57abab?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" 
-                             alt="Remodelación de Cocina Integral" 
-                             class="w-full h-full object-cover">
-                        <div class="absolute inset-0 bg-gradient-to-t from-black to-transparent opacity-70"></div>
-                        <div class="absolute bottom-0 left-0 p-4">
-                            <span class="bg-taupe text-white text-xs px-2 py-1 rounded-full">Residencial</span>
-                        </div>
-                    </div>
-                    <div class="p-6">
-                        <h3 class="heading-font text-xl font-bold text-gray-800 mb-2">Remodelación de Cocina Integral</h3>
-                        <p class="text-gray-600 text-sm mb-4">
-                            Transformación completa de una cocina en Bogotá, optimizando el espacio para una familia que ama cocinar y compartir.
-                        </p>
-                        <a href="proyecto-cocina-bogota.html" class="text-olive font-medium hover:underline">Ver proyecto completo →</a>
-                    </div>
-                </div>
-            </div>
-            
-            <div class="text-center mt-12">
-                <a href="proyectos.html" class="inline-block bg-olive text-white px-8 py-3 rounded-full font-medium hover-bg-olive transition">
-                    Ver Más Proyectos de Diseño
-                </a>
-            </div>
-        </div>
-    </section>
-
-    <!-- Testimonials -->
-    <section class="py-16 md:py-24 bg-gray-900 text-white">
-        <div class="container mx-auto px-6">
-            <div class="text-center mb-16">
-                <h2 class="heading-font text-3xl md:text-4xl font-bold mb-4">
-                    Lo Que Dicen Nuestros Clientes
-                </h2>
-                <p class="text-lg text-gray-300 max-w-3xl mx-auto">
-                    Experiencias reales de clientes que han transformado sus espacios con nuestro servicio de diseño.
-                </p>
-            </div>
-            
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto">
-                <!-- Testimonial 1 -->
-                <div class="bg-gray-800 p-8 rounded-xl">
-                    <div class="flex items-center mb-4">
-                        <div class="text-olive text-2xl mr-2">
-                            <i class="fas fa-star"></i>
-                            <i class="fas fa-star"></i>
-                            <i class="fas fa-star"></i>
-                            <i class="fas fa-star"></i>
-                            <i class="fas fa-star"></i>
-                        </div>
-                    </div>
-                    <p class="text-gray-300 italic mb-6">
-                        "Habitta entendió perfectamente lo que necesitábamos para nuestro apartamento. Su enfoque en la funcionalidad hizo que cada centímetro fuera útil, y el resultado estético superó todas nuestras expectativas. Ahora tenemos un hogar que realmente refleja nuestra personalidad."
-                    </p>
-                    <div class="flex items-center">
-                        <div class="bg-gray-700 rounded-full w-12 h-12 flex items-center justify-center mr-4">
-                            <i class="fas fa-user text-gray-400"></i>
-                        </div>
-                        <div>
-                            <h4 class="font-bold">María Fernanda G.</h4>
-                            <p class="text-gray-400 text-sm">Apartamento en Bogotá</p>
-                        </div>
-                    </div>
-                </div>
-                
-                <!-- Testimonial 2 -->
-                <div class="bg-gray-800 p-8 rounded-xl">
-                    <div class="flex items-center mb-4">
-                        <div class="text-olive text-2xl mr-2">
-                            <i class="fas fa-star"></i>
-                            <i class="fas fa-star"></i>
-                            <i class="fas fa-star"></i>
-                            <i class="fas fa-star"></i>
-                            <i class="fas fa-star"></i>
-                        </div>
-                    </div>
-                    <p class="text-gray-300 italic mb-6">
-                        "Contratamos a Habitta para el diseño de nuestras nuevas oficinas. Su capacidad para traducir nuestra cultura corporativa en un espacio físico fue impresionante. Los empleados están encantados con los espacios colaborativos y la iluminación natural que incorporaron en el diseño."
-                    </p>
-                    <div class="flex items-center">
-                        <div class="bg-gray-700 rounded-full w-12 h-12 flex items-center justify-center mr-4">
-                            <i class="fas fa-user text-gray-400"></i>
-                        </div>
-                        <div>
-                            <h4 class="font-bold">Carlos Andrés R.</h4>
-                            <p class="text-gray-400 text-sm">Oficinas en Medellín</p>
-                        </div>
                     </div>
                 </div>
             </div>
@@ -638,7 +481,7 @@
                     Respuestas a las preguntas más comunes sobre nuestro servicio de diseño interior y arquitectura funcional.
                 </p>
             </div>
-            
+
             <div class="max-w-3xl mx-auto">
                 <!-- FAQ 1 -->
                 <div class="mb-8">
@@ -647,7 +490,7 @@
                         Los costos varían según la complejidad del proyecto, los metros cuadrados y los servicios específicos requeridos. Ofrecemos diferentes paquetes adaptados a diversas necesidades y presupuestos. Durante la consulta inicial, analizamos tus requerimientos y te presentamos opciones claras con sus respectivos costos.
                     </p>
                 </div>
-                
+
                 <!-- FAQ 2 -->
                 <div class="mb-8">
                     <h3 class="heading-font text-xl font-bold text-gray-800 mb-3">¿Qué incluye exactamente la entrega de planos y diseño?</h3>
@@ -655,7 +498,7 @@
                         Nuestra entrega típica incluye: planos arquitectónicos detallados (plantas, alzados, cortes), planos de iluminación y electricidad, especificaciones de materiales y acabados, moodboards conceptuales, renders 3D de espacios clave, y en algunos casos, lista de mobiliario recomendado. Todo documentado en formato físico y digital.
                     </p>
                 </div>
-                
+
                 <!-- FAQ 3 -->
                 <div class="mb-8">
                     <h3 class="heading-font text-xl font-bold text-gray-800 mb-3">¿Pueden trabajar con un presupuesto limitado para el diseño?</h3>
@@ -663,7 +506,7 @@
                         ¡Absolutamente! Uno de nuestros principios es el diseño consciente del presupuesto. Podemos priorizar elementos clave, sugerir alternativas económicas sin sacrificar calidad, y diseñar por fases de implementación. La creatividad florece con limitaciones, y sabemos cómo maximizar tu inversión.
                     </p>
                 </div>
-                
+
                 <!-- FAQ 4 -->
                 <div class="mb-8">
                     <h3 class="heading-font text-xl font-bold text-gray-800 mb-3">¿Cómo se diferencia el diseño interior de la decoración?</h3>
@@ -671,7 +514,7 @@
                         Mientras la decoración se enfoca en aspectos superficiales como colores y mobiliario, el diseño interior que practicamos en Habitta va mucho más allá: replanteamos distribuciones, optimizamos flujos, resolvemos problemas funcionales, y creamos espacios desde su estructura básica. La decoración es solo una parte del proceso integral de diseño.
                     </p>
                 </div>
-                
+
                 <!-- FAQ 5 -->
                 <div class="mb-8">
                     <h3 class="heading-font text-xl font-bold text-gray-800 mb-3">¿Qué pasa si quiero hacer cambios durante el proceso de diseño?</h3>
@@ -679,7 +522,7 @@
                         Los cambios son normales y esperados en un proceso creativo colaborativo. Incluimos un número determinado de revisiones en nuestros paquetes, y para cambios mayores después de ciertas etapas, evaluamos el impacto en tiempo y costos. Nuestra metodología flexible permite ajustes sin comprometer la calidad del resultado final.
                     </p>
                 </div>
-                
+
                 <!-- FAQ 6 -->
                 <div>
                     <h3 class="heading-font text-xl font-bold text-gray-800 mb-3">¿Ofrecen servicio de ejecución después del diseño?</h3>
@@ -692,206 +535,68 @@
     </section>
 
     <!-- CTA Section -->
-    <section id="contacto" class="py-16 md:py-24 bg-olive text-white">
+    <section id="contacto" class="py-16 md:py-24 bg-olive">
         <div class="container mx-auto px-6">
-            <div class="max-w-4xl mx-auto text-center">
-                <h2 class="heading-font text-3xl md:text-4xl font-bold mb-6">
-                    ¿Listo para Dar el Primer Paso Hacia el Espacio que Sueñas?
-                </h2>
-                <p class="text-xl mb-8 max-w-3xl mx-auto">
-                    Iniciemos la conversación sobre tu proyecto de diseño. Cuéntanos tus ideas y te guiaremos en el proceso para hacerlas realidad.
-                </p>
-                
-                <div class="bg-white rounded-xl p-8 text-left max-w-2xl mx-auto">
-                    <h3 class="heading-font text-2xl font-bold text-gray-800 mb-6 text-center">
-                        Solicita tu Consulta de Diseño
-                    </h3>
-                    <form class="space-y-4">
-                        <div>
-                            <label for="name" class="block text-gray-700 mb-2">Nombre completo</label>
-                            <input type="text" id="name" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-olive focus:border-olive">
-                        </div>
-                        
-                        <div>
-                            <label for="email" class="block text-gray-700 mb-2">Correo electrónico</label>
-                            <input type="email" id="email" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-olive focus:border-olive">
-                        </div>
-                        
-                        <div>
-                            <label for="phone" class="block text-gray-700 mb-2">Teléfono</label>
-                            <input type="tel" id="phone" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-olive focus:border-olive">
-                        </div>
-                        
-                        <div>
-                            <label for="project-type" class="block text-gray-700 mb-2">Tipo de proyecto</label>
-                            <select id="project-type" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-olive focus:border-olive">
-                                <option value="">Selecciona una opción</option>
-                                <option value="residencial">Residencial (Apartamento/Casa)</option>
-                                <option value="comercial">Comercial (Oficina/Local)</option>
-                                <option value="vis">Proyecto VIS</option>
-                                <option value="otro">Otro</option>
-                            </select>
-                        </div>
-                        
-                        <div>
-                            <label for="size" class="block text-gray-700 mb-2">Tamaño aproximado (m²)</label>
-                            <input type="text" id="size" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-olive focus:border-olive">
-                        </div>
-                        
-                        <div>
-                            <label for="message" class="block text-gray-700 mb-2">¿Qué esperas lograr con el diseño de tu espacio?</label>
-                            <textarea id="message" rows="4" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-olive focus:border-olive"></textarea>
-                        </div>
-                        
-                        <div class="pt-2">
-                            <button type="submit" class="w-full bg-olive text-white px-6 py-3 rounded-full font-medium hover-bg-olive border-2 border-white transition">
-                                Enviar Solicitud
-                            </button>
-                        </div>
-                    </form>
-                </div>
-                
-                <p class="text-white mt-8 text-lg">
-                    ¿Prefieres hablar directamente? Llámanos al <a href="tel:+573001234567" class="font-bold underline">+57 300 123 4567</a> o escríbenos a <a href="mailto:diseno@habitta.co" class="font-bold underline">diseno@habitta.co</a>
-                </p>
+            <div class="max-w-3xl mx-auto text-center">
+                <h2 class="heading-font text-3xl md:text-4xl font-bold text-white mb-4">Cotiza tu diseño interior</h2>
+                <p class="text-lg text-white mb-8">Llena estos datos y te abrimos WhatsApp con el mensaje listo. Solo tienes que enviarlo.</p>
+                <form class="lead-form bg-white rounded-xl p-6 md:p-8 shadow-lg grid grid-cols-1 md:grid-cols-2 gap-6 text-left">
+                    <div><label for="nombre" class="block text-gray-800 font-medium mb-2 text-left">Tu nombre</label><input type="text" id="nombre" name="nombre" autocomplete="name" required class="w-full px-4 py-3 border border-gray-300 rounded-lg bg-white text-gray-800"></div>
+                    <div><label for="servicio" class="block text-gray-800 font-medium mb-2 text-left">¿Qué necesitas?</label><select id="servicio" name="servicio" required class="w-full px-4 py-3 border border-gray-300 rounded-lg bg-white text-gray-800"><option value="">Selecciona una opción</option><option>Remodelación</option><option>Acabados VIS u obra gris</option><option selected>Diseño interior</option><option>Cocina, clósets o carpintería</option><option>Construcción</option><option>Otro</option></select></div>
+                    <div><label for="ubicacion" class="block text-gray-800 font-medium mb-2 text-left">Barrio o municipio</label><input type="text" id="ubicacion" name="ubicacion" required placeholder="Ej.: Suba, Mosquera, Chía" class="w-full px-4 py-3 border border-gray-300 rounded-lg bg-white text-gray-800"></div>
+                    <div><label for="area" class="block text-gray-800 font-medium mb-2 text-left">Área aproximada en m² (opcional)</label><input type="text" id="area" name="area" inputmode="numeric" class="w-full px-4 py-3 border border-gray-300 rounded-lg bg-white text-gray-800"></div>
+                    <div class="md:col-span-2"><label for="inicio" class="block text-gray-800 font-medium mb-2 text-left">¿Cuándo quieres empezar?</label><select id="inicio" name="inicio" class="w-full px-4 py-3 border border-gray-300 rounded-lg bg-white text-gray-800"><option>Lo antes posible</option><option>En 1 a 3 meses</option><option>En más de 3 meses</option><option>Apenas estoy averiguando</option></select></div>
+                    <div class="md:col-span-2"><label for="mensaje" class="block text-gray-800 font-medium mb-2 text-left">Cuéntanos un poco más (opcional)</label><textarea id="mensaje" name="mensaje" rows="3" class="w-full px-4 py-3 border border-gray-300 rounded-lg bg-white text-gray-800"></textarea></div>
+                    <div class="md:col-span-2">
+                        <button type="submit" class="w-full bg-terracota text-white px-6 py-4 rounded-full font-medium hover-bg-terracota transition"><i class="fab fa-whatsapp mr-2"></i>Continuar en WhatsApp</button>
+                        <p class="form-status text-gray-600 text-sm mt-4 text-center" role="status">Esta página no guarda tus datos. Consulta la <a href="privacidad.html" class="underline">política de datos</a>.</p>
+                    </div>
+                </form>
+                <p class="text-white mt-6">¿Prefieres hablar? Llámanos al <a href="tel:+573123033863" data-lead="telefono" class="font-bold underline">+57 312 303 3863</a></p>
             </div>
         </div>
     </section>
 
     <!-- Footer -->
-    <footer class="bg-gray-900 text-white py-12">
+    <footer class="bg-gray-900 text-white pt-12 pb-24 md:pb-12">
         <div class="container mx-auto px-6">
             <div class="grid grid-cols-1 md:grid-cols-4 gap-12">
                 <div>
-                    <img src="https://via.placeholder.com/150x50?text=Habitta" alt="Habitta Logo" class="h-10 mb-6">
-                    <p class="text-gray-400 mb-4">
-                        Co-creamos espacios con alma, fusionando estética, funcionalidad y tu propósito vital.
-                    </p>
-                    <div class="flex space-x-4">
-                        <a href="#" class="text-gray-400 hover:text-white transition">
-                            <i class="fab fa-facebook-f"></i>
-                        </a>
-                        <a href="#" class="text-gray-400 hover:text-white transition">
-                            <i class="fab fa-instagram"></i>
-                        </a>
-                        <a href="#" class="text-gray-400 hover:text-white transition">
-                            <i class="fab fa-linkedin-in"></i>
-                        </a>
-                        <a href="#" class="text-gray-400 hover:text-white transition">
-                            <i class="fab fa-pinterest-p"></i>
-                        </a>
-                    </div>
+                    <span class="heading-font text-2xl font-bold text-white">Habitta<span class="text-terracota">.</span></span>
+                    <p class="text-gray-400 mt-4">Diseño interior, remodelación y acabados en Bogotá y la Sabana.</p>
                 </div>
-                
                 <div>
                     <h3 class="heading-font text-lg font-bold mb-6">Servicios</h3>
                     <ul class="space-y-3">
-                        <li><a href="servicio-diseno.html" class="text-gray-400 hover:text-white transition">Diseño Interior</a></li>
-                        <li><a href="servicio-remodelacion.html" class="text-gray-400 hover:text-white transition">Remodelación</a></li>
-                        <li><a href="servicio-construccion.html" class="text-gray-400 hover:text-white transition">Construcción</a></li>
-                        <li><a href="servicio-acabados.html" class="text-gray-400 hover:text-white transition">Acabados</a></li>
-                        <li><a href="servicios.html" class="text-gray-400 hover:text-white transition">Proyectos VIS</a></li>
+                        <li><a href="remodelacion-adecuacion.html" class="text-gray-400 hover:text-white transition">Remodelación</a></li>
+                        <li><a href="adecuacion-vis-vip.html" class="text-gray-400 hover:text-white transition">Acabados VIS y obra gris</a></li>
+                        <li><a href="diseno-interior.html" class="text-gray-400 hover:text-white transition">Diseño interior</a></li>
+                        <li><a href="construccion.html" class="text-gray-400 hover:text-white transition">Construcción</a></li>
                     </ul>
                 </div>
-                
                 <div>
-                    <h3 class="heading-font text-lg font-bold mb-6">Empresa</h3>
+                    <h3 class="heading-font text-lg font-bold mb-6">Habitta</h3>
                     <ul class="space-y-3">
                         <li><a href="nosotros.html" class="text-gray-400 hover:text-white transition">Nosotros</a></li>
-                        <li><a href="proyectos.html" class="text-gray-400 hover:text-white transition">Proyectos</a></li>
-                        <li><a href="blog.html" class="text-gray-400 hover:text-white transition">Blog</a></li>
-                        <li><a href="testimonios.html" class="text-gray-400 hover:text-white transition">Testimonios</a></li>
+                        <li><a href="estilos.html" class="text-gray-400 hover:text-white transition">Guía de estilos</a></li>
                         <li><a href="contacto.html" class="text-gray-400 hover:text-white transition">Contacto</a></li>
+                        <li><a href="privacidad.html" class="text-gray-400 hover:text-white transition">Política de datos</a></li>
                     </ul>
                 </div>
-                
                 <div>
                     <h3 class="heading-font text-lg font-bold mb-6">Contacto</h3>
                     <ul class="space-y-3 text-gray-400">
-                        <li class="flex items-start">
-                            <i class="fas fa-map-marker-alt mt-1 mr-3 text-olive"></i>
-                            <span>Calle 123 #45-67, Bogotá, Colombia</span>
-                        </li>
-                        <li class="flex items-center">
-                            <i class="fas fa-phone-alt mr-3 text-olive"></i>
-                            <a href="tel:+573001234567" class="hover:text-white transition">+57 300 123 4567</a>
-                        </li>
-                        <li class="flex items-center">
-                            <i class="fas fa-envelope mr-3 text-olive"></i>
-                            <a href="mailto:hola@habitta.co" class="hover:text-white transition">hola@habitta.co</a>
-                        </li>
-                        <li class="flex items-center">
-                            <i class="fas fa-clock mr-3 text-olive"></i>
-                            <span>Lun-Vie: 9am - 6pm</span>
-                        </li>
+                        <li><i class="fas fa-phone-alt mr-3"></i><a href="tel:+573123033863" data-lead="telefono" class="hover:text-white transition">+57 312 303 3863</a></li>
+                        <li><i class="fab fa-whatsapp mr-3"></i><a href="https://wa.me/573123033863?text=Hola%20Habitta%2C%20quiero%20cotizar%20un%20proyecto." data-lead="footer" class="hover:text-white transition">WhatsApp</a></li>
+                        <li><i class="fas fa-map-marker-alt mr-3"></i>Bogotá y la Sabana</li>
                     </ul>
                 </div>
             </div>
-            
-            <div class="border-t border-gray-800 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center">
-                <p class="text-gray-500 text-sm mb-4 md:mb-0">
-                    &copy; 2023 Habitta. Todos los derechos reservados.
-                </p>
-                <div class="flex space-x-6">
-                    <a href="#" class="text-gray-500 hover:text-white text-sm transition">Política de Privacidad</a>
-                    <a href="#" class="text-gray-500 hover:text-white text-sm transition">Términos y Condiciones</a>
-                    <a href="#" class="text-gray-500 hover:text-white text-sm transition">Mapa del Sitio</a>
-                </div>
-            </div>
+            <p class="border-t border-gray-800 mt-12 pt-8 text-gray-400 text-sm">&copy; 2026 Habitta, una marca de High Insight SAS.</p>
         </div>
     </footer>
 
-    <script>
-        // Mobile menu functionality
-        const openMenu = document.getElementById('openMenu');
-        const closeMenu = document.getElementById('closeMenu');
-        const mobileMenu = document.getElementById('mobileMenu');
-        
-        openMenu.addEventListener('click', () => {
-            mobileMenu.classList.remove('menu-closed');
-            mobileMenu.classList.add('menu-open');
-            document.body.style.overflow = 'hidden';
-        });
-        
-        closeMenu.addEventListener('click', () => {
-            mobileMenu.classList.remove('menu-open');
-            mobileMenu.classList.add('menu-closed');
-            document.body.style.overflow = 'auto';
-        });
-        
-        // Smooth scrolling for anchor links
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function (e) {
-                e.preventDefault();
-                
-                const targetId = this.getAttribute('href');
-                if (targetId === '#') return;
-                
-                const targetElement = document.querySelector(targetId);
-                if (targetElement) {
-                    targetElement.scrollIntoView({
-                        behavior: 'smooth'
-                    });
-                    
-                    // Close mobile menu if open
-                    if (mobileMenu.classList.contains('menu-open')) {
-                        mobileMenu.classList.remove('menu-open');
-                        mobileMenu.classList.add('menu-closed');
-                        document.body.style.overflow = 'auto';
-                    }
-                }
-            });
-        });
-        
-        // Add shadow to header on scroll
-        window.addEventListener('scroll', () => {
-            const header = document.querySelector('header');
-            if (window.scrollY > 50) {
-                header.classList.add('shadow-lg');
-            } else {
-                header.classList.remove('shadow-lg');
-            }
-        });
-    </script>
+    <a href="https://wa.me/573123033863?text=Hola%20Habitta%2C%20quiero%20cotizar%20un%20proyecto." data-lead="flotante" class="wa-float" aria-label="Escríbenos por WhatsApp"><i class="fab fa-whatsapp"></i><span>Cotizar</span></a>
+    <script src="assets/site.js" defer></script>
 </body>
 </html>

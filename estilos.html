@@ -1,143 +1,149 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es-CO">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Explora los principales estilos de diseño interior con Habitta: Industrial, Contemporáneo, Nórdico, Minimalista y Cálido. Te ayudamos a definir el estilo perfecto para tu espacio en Colombia.">
-    <meta name="keywords" content="estilos diseño interior, tendencias decoración 2025, ideas estilos apartamentos, definir estilo hogar, guía de estilos Habitta, diseño industrial características, decoración contemporánea, interiorismo nórdico">
-    <title>Guía de Estilos de Diseño Interior y Decoración | Habitta Colombia</title>
-    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Estilos de Diseño Interior: Guía para Elegir el Tuyo | Habitta</title>
+    <meta name="description" content="Industrial, contemporáneo, nórdico, minimalista o cálido: compara estilos de diseño interior y descubre cuál va con tu apartamento.">
+    <link rel="canonical" href="https://www.habitta.com.co/estilos.html">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "HomeAndConstructionBusiness", "@id": "https://www.habitta.com.co/#habitta", "name": "Habitta", "url": "https://www.habitta.com.co/", "telephone": "+573123033863", "description": "Diseño interior, remodelación y acabados en Bogotá y la Sabana.", "areaServed": [{"@type": "City", "name": "Bogotá"}, {"@type": "AdministrativeArea", "name": "Cundinamarca"}], "parentOrganization": {"@type": "Organization", "name": "High Insight SAS"}}]}</script>
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_CO">
+    <meta property="og:site_name" content="Habitta">
+    <meta property="og:title" content="Estilos de Diseño Interior: Guía para Elegir el Tuyo | Habitta">
+    <meta property="og:description" content="Industrial, contemporáneo, nórdico, minimalista o cálido: compara estilos de diseño interior y descubre cuál va con tu apartamento.">
+    <meta property="og:url" content="https://www.habitta.com.co/estilos.html">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&amp;fit=crop&amp;w=1200&amp;h=630&amp;q=80">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&amp;family=Playfair+Display:wght@600;700&amp;display=swap">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/tailwind.css">
     <style>
-        @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap');
-        
+
         body {
             font-family: 'Montserrat', sans-serif;
         }
-        
+
         .heading-font {
             font-family: 'Playfair Display', serif;
         }
-        
+
         .hero-overlay {
             background: rgba(0, 0, 0, 0.3);
             background: linear-gradient(90deg, rgba(0, 0, 0, 0.5) 0%, rgba(0, 0, 0, 0.2) 100%);
         }
-        
+
         .text-olive {
-            color: #6b8e23;
+            color: #5a7a1e;
         }
-        
+
         .bg-olive {
-            background-color: #6b8e23;
-        }
-        
-        .border-olive {
-            border-color: #6b8e23;
-        }
-        
-        .hover-bg-olive:hover {
             background-color: #5a7a1e;
         }
-        
+
+        .border-olive {
+            border-color: #5a7a1e;
+        }
+
+        .hover-bg-olive:hover {
+            background-color: #4a6518;
+        }
+
         .text-terracota {
-            color: #e2725b;
+            color: #b9523b;
         }
-        
+
         .bg-terracota {
-            background-color: #e2725b;
+            background-color: #b9523b;
         }
-        
+
         .hover-bg-terracota:hover {
-            background-color: #d1624b;
+            background-color: #9f4430;
         }
-        
+
         .text-taupe {
             color: #b8a99a;
         }
-        
+
         .bg-taupe {
             background-color: #b8a99a;
         }
-        
+
         .style-card:hover {
             transform: translateY(-5px);
             box-shadow: 0 10px 25px rgba(0,0,0,0.1);
         }
-        
+
         .style-card {
             transition: all 0.3s ease;
         }
-        
+
         .style-tag {
             transition: all 0.2s ease;
         }
-        
+
         .style-tag:hover {
-            background-color: #6b8e23;
+            background-color: #5a7a1e;
             color: white;
         }
-        
+
         .moodboard-item {
             transition: all 0.3s ease;
         }
-        
+
         .moodboard-item:hover {
             transform: scale(1.05);
             z-index: 10;
         }
-        
+
         .menu-open {
             transform: translateX(0);
         }
-        
+
         .menu-closed {
             transform: translateX(100%);
         }
-        
+
         .transition-slow {
             transition: all 0.5s ease;
         }
-        
+
         .accordion-content {
             max-height: 0;
             overflow: hidden;
             transition: max-height 0.3s ease;
         }
-        
+
         .accordion-content.active {
             max-height: 500px;
         }
-        
+
         @media (max-width: 768px) {
             .moodboard-grid {
                 grid-template-columns: repeat(2, 1fr);
             }
         }
     </style>
+    <link rel="stylesheet" href="assets/site.css">
 </head>
 <body class="bg-white text-gray-800">
     <!-- Mobile Menu -->
-    <div id="mobileMenu" class="fixed inset-0 z-50 bg-white w-full h-full menu-closed transition-slow">
+    <div id="mobileMenu" class="fixed inset-0 z-50 bg-white w-full h-full menu-closed transition-slow" aria-hidden="true">
         <div class="container mx-auto px-6 py-8">
             <div class="flex justify-between items-center mb-12">
-                <img src="https://via.placeholder.com/150x50?text=Habitta" alt="Habitta Logo" class="h-10">
-                <button id="closeMenu" class="text-gray-800 text-2xl">
-                    <i class="fas fa-times"></i>
-                </button>
+                <span class="heading-font text-2xl font-bold text-gray-900">Habitta<span class="text-terracota">.</span></span>
+                <button id="closeMenu" class="text-gray-800 text-2xl" aria-label="Cerrar menú"><i class="fas fa-times"></i></button>
             </div>
             <nav class="flex flex-col space-y-6">
                 <a href="index.html" class="text-gray-800 text-xl font-medium">Inicio</a>
-                <a href="nosotros.html" class="text-gray-800 text-xl font-medium">Nosotros</a>
                 <a href="servicios.html" class="text-gray-800 text-xl font-medium">Servicios</a>
                 <a href="estilos.html" class="text-olive text-xl font-medium">Estilos</a>
-                <a href="proyectos.html" class="text-gray-800 text-xl font-medium">Proyectos</a>
-                <a href="blog.html" class="text-gray-800 text-xl font-medium">Blog</a>
+                <a href="nosotros.html" class="text-gray-800 text-xl font-medium">Nosotros</a>
                 <a href="contacto.html" class="text-gray-800 text-xl font-medium">Contacto</a>
             </nav>
-            <div class="mt-12">
-                <a href="contacto.html" class="inline-block bg-olive text-white px-6 py-3 rounded-full font-medium hover-bg-olive">Contacto</a>
-            </div>
+            <a href="https://wa.me/573123033863?text=Hola%20Habitta%2C%20quiero%20cotizar%20un%20proyecto." data-lead="menu" class="mt-12 inline-block bg-olive text-white px-6 py-3 rounded-full font-medium hover-bg-olive">Cotizar por WhatsApp</a>
         </div>
     </div>
 
@@ -145,45 +151,35 @@
     <header class="sticky top-0 z-40 bg-white shadow-sm">
         <div class="container mx-auto px-6 py-4">
             <div class="flex justify-between items-center">
-                <a href="index.html" class="flex items-center">
-                    <img src="https://via.placeholder.com/150x50?text=Habitta" alt="Habitta Logo" class="h-10">
-                </a>
-                
+                <a href="index.html" aria-label="Habitta, inicio"><span class="heading-font text-2xl font-bold text-gray-900">Habitta<span class="text-terracota">.</span></span></a>
                 <nav class="hidden md:flex space-x-8">
                     <a href="index.html" class="text-gray-800 hover:text-olive transition">Inicio</a>
-                    <a href="nosotros.html" class="text-gray-800 hover:text-olive transition">Nosotros</a>
                     <a href="servicios.html" class="text-gray-800 hover:text-olive transition">Servicios</a>
                     <a href="estilos.html" class="text-olive font-medium">Estilos</a>
-                    <a href="proyectos.html" class="text-gray-800 hover:text-olive transition">Proyectos</a>
-                    <a href="blog.html" class="text-gray-800 hover:text-olive transition">Blog</a>
+                    <a href="nosotros.html" class="text-gray-800 hover:text-olive transition">Nosotros</a>
                     <a href="contacto.html" class="text-gray-800 hover:text-olive transition">Contacto</a>
                 </nav>
-                
-                <div class="hidden md:block">
-                    <a href="contacto.html" class="bg-olive text-white px-6 py-2 rounded-full font-medium hover-bg-olive transition">Contacto</a>
-                </div>
-                
-                <button id="openMenu" class="md:hidden text-gray-800 text-xl">
-                    <i class="fas fa-bars"></i>
-                </button>
+                <a href="https://wa.me/573123033863?text=Hola%20Habitta%2C%20quiero%20cotizar%20un%20proyecto." data-lead="header" class="hidden md:inline-block bg-olive text-white px-6 py-2 rounded-full font-medium hover-bg-olive transition">Cotizar</a>
+                <button id="openMenu" class="md:hidden text-gray-800 text-xl" aria-label="Abrir menú"><i class="fas fa-bars"></i></button>
             </div>
         </div>
     </header>
 
     <!-- Hero Section -->
-    <section class="relative h-96 flex items-center">
+    <section class="relative min-h-96 py-16 flex items-center">
         <div class="absolute inset-0 hero-overlay z-10"></div>
-        <img src="https://images.unsplash.com/photo-1616486336852-ec10c2e479b9?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1740&q=80" 
-              alt="Estilos de diseño interior" 
+        <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&amp;fit=crop&amp;w=1400&amp;q=70"
+              alt="Estilos de diseño interior"
               class="absolute inset-0 w-full h-full object-cover">
-                
+
         <div class="container mx-auto px-6 relative z-20">
             <h1 class="heading-font text-4xl md:text-5xl font-bold text-white mb-4">
-                Encuentra Tu Estilo, Transforma Tu Espacio
+                Estilos de diseño interior: encuentra el tuyo
             </h1>
             <p class="text-xl text-white max-w-2xl">
                 Descubre cómo cada estilo de diseño puede reflejar tu personalidad y propósito vital. Más que tendencias, buscamos tu esencia.
             </p>
+            <a href="#contacto" class="mt-8 inline-block bg-olive text-white px-8 py-3 rounded-full font-medium hover-bg-olive transition">Cotiza tu proyecto</a>
         </div>
     </section>
 
@@ -198,7 +194,7 @@
                     El estilo no es una imposición de tendencias, sino una herramienta para expresar quién eres. Estas preguntas te ayudarán a comenzar a definir tu estilo personal.
                 </p>
             </div>
-            
+
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
                 <!-- Question 1 -->
                 <div class="bg-white p-8 rounded-lg shadow-md hover:shadow-lg transition">
@@ -212,7 +208,7 @@
                         ¿Qué emociones quieres que tu espacio evoque? ¿Calma, energía, sofisticación, confort?
                     </p>
                 </div>
-                
+
                 <!-- Question 2 -->
                 <div class="bg-white p-8 rounded-lg shadow-md hover:shadow-lg transition">
                     <div class="bg-olive text-white p-4 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-6">
@@ -225,7 +221,7 @@
                         ¿Qué colores, texturas y materiales te atraen instintivamente? ¿Madera, metal, tejidos naturales?
                     </p>
                 </div>
-                
+
                 <!-- Question 3 -->
                 <div class="bg-white p-8 rounded-lg shadow-md hover:shadow-lg transition">
                     <div class="bg-olive text-white p-4 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-6">
@@ -238,7 +234,7 @@
                         ¿Cómo es tu día a día? ¿Qué actividades realizarás en el espacio? La funcionalidad influye en el estilo.
                     </p>
                 </div>
-                
+
                 <!-- Question 4 -->
                 <div class="bg-white p-8 rounded-lg shadow-md hover:shadow-lg transition">
                     <div class="bg-olive text-white p-4 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-6">
@@ -252,9 +248,9 @@
                     </p>
                 </div>
             </div>
-            
+
             <div class="text-center mt-12">
-                <a href="contacto.html" class="inline-block bg-olive text-white px-8 py-3 rounded-full font-medium hover-bg-olive transition">
+                <a href="#contacto" class="inline-block bg-olive text-white px-8 py-3 rounded-full font-medium hover-bg-olive transition">
                     Conversemos sobre Tus Ideas
                 </a>
             </div>
@@ -272,87 +268,84 @@
                     Un moodboard es una excelente herramienta para visualizar y definir tu estilo. Reúne imágenes, colores, texturas y objetos que te inspiren.
                 </p>
             </div>
-            
+
             <div class="bg-gray-100 p-8 rounded-lg">
                 <div class="grid grid-cols-3 md:grid-cols-5 gap-4 moodboard-grid">
                     <!-- Moodboard Item 1 -->
                     <div class="moodboard-item bg-white p-2 rounded shadow-md">
-                        <img src="https://images.unsplash.com/photo-1616486338815-3e8d56d7a7a3?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1740&q=80" 
-                             alt="Inspiración de diseño" 
+                        <img loading="lazy" src="https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&amp;fit=crop&amp;w=1400&amp;q=70"
+                             alt="Inspiración de diseño"
                              class="w-full h-full object-cover rounded">
                     </div>
-                    
+
                     <!-- Moodboard Item 2 -->
                     <div class="moodboard-item bg-white p-2 rounded shadow-md">
-                        <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1600&q=80" 
-                             alt="Inspiración de diseño" 
+                        <img loading="lazy" src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&amp;fit=crop&amp;w=1400&amp;q=70"
+                             alt="Inspiración de diseño"
                              class="w-full h-full object-cover rounded">
                     </div>
-                    
+
                     <!-- Moodboard Item 3 -->
                     <div class="moodboard-item bg-white p-2 rounded shadow-md">
-                        <img src="https://images.unsplash.com/photo-1616486338815-3e8d56d7a7a3?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1740&q=80" 
-                             alt="Inspiración de diseño" 
+                        <img loading="lazy" src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&amp;fit=crop&amp;w=1400&amp;q=70"
+                             alt="Inspiración de diseño"
                              class="w-full h-full object-cover rounded">
                     </div>
-                    
+
                     <!-- Moodboard Item 4 -->
                     <div class="moodboard-item bg-white p-2 rounded shadow-md">
-                        <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1600&q=80" 
-                             alt="Inspiración de diseño" 
+                        <img loading="lazy" src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&amp;fit=crop&amp;w=1400&amp;q=70"
+                             alt="Inspiración de diseño"
                              class="w-full h-full object-cover rounded">
                     </div>
-                    
+
                     <!-- Moodboard Item 5 -->
                     <div class="moodboard-item bg-white p-2 rounded shadow-md">
-                        <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1600&q=80" 
-                             alt="Inspiración de diseño" 
+                        <img loading="lazy" src="https://images.unsplash.com/photo-1583847268964-b28dc8f51f92?auto=format&amp;fit=crop&amp;w=1400&amp;q=70"
+                             alt="Inspiración de diseño"
                              class="w-full h-full object-cover rounded">
                     </div>
-                    
+
                     <!-- Moodboard Item 6 -->
                     <div class="moodboard-item bg-white p-2 rounded shadow-md">
-                        <img src="https://images.unsplash.com/photo-1616486338815-3e8d56d7a7a3?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1740&q=80" 
-                             alt="Inspiración de diseño" 
+                        <img loading="lazy" src="https://images.unsplash.com/photo-1600121848594-d8644e57abab?auto=format&amp;fit=crop&amp;w=1400&amp;q=70"
+                             alt="Inspiración de diseño"
                              class="w-full h-full object-cover rounded">
                     </div>
-                    
+
                     <!-- Moodboard Item 7 -->
                     <div class="moodboard-item bg-white p-2 rounded shadow-md">
-                        <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1600&q=80" 
-                             alt="Inspiración de diseño" 
+                        <img loading="lazy" src="https://images.unsplash.com/photo-1617806118233-18e1de247200?auto=format&amp;fit=crop&amp;w=1400&amp;q=70"
+                             alt="Inspiración de diseño"
                              class="w-full h-full object-cover rounded">
                     </div>
-                    
+
                     <!-- Moodboard Item 8 -->
                     <div class="moodboard-item bg-white p-2 rounded shadow-md">
-                        <img src="https://images.unsplash.com/photo-1616486338815-3e8d56d7a7a3?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1740&q=80" 
-                             alt="Inspiración de diseño" 
+                        <img loading="lazy" src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&amp;fit=crop&amp;w=1400&amp;q=70"
+                             alt="Inspiración de diseño"
                              class="w-full h-full object-cover rounded">
                     </div>
-                    
+
                     <!-- Moodboard Item 9 -->
                     <div class="moodboard-item bg-white p-2 rounded shadow-md">
-                        <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1600&q=80" 
-                             alt="Inspiración de diseño" 
+                        <img loading="lazy" src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&amp;fit=crop&amp;w=1400&amp;q=70"
+                             alt="Inspiración de diseño"
                              class="w-full h-full object-cover rounded">
                     </div>
-                    
+
                     <!-- Moodboard Item 10 -->
                     <div class="moodboard-item bg-white p-2 rounded shadow-md">
-                        <img src="https://images.unsplash.com/photo-1616486338815-3e8d56d7a7a3?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1740&q=80" 
-                             alt="Inspiración de diseño" 
+                        <img loading="lazy" src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&amp;fit=crop&amp;w=1400&amp;q=70"
+                             alt="Inspiración de diseño"
                              class="w-full h-full object-cover rounded">
                     </div>
                 </div>
-                
+
                 <div class="mt-8 text-center">
                     <p class="text-gray-600 mb-4">
                         Recolecta imágenes que te inspiren, muestras de colores, texturas y objetos que amas. Observa qué patrones emergen.
                     </p>
-                    <a href="#" class="text-olive font-medium hover:underline">
-                        <i class="fas fa-download mr-2"></i> Descarga nuestra guía para crear moodboards
-                    </a>
                 </div>
             </div>
         </div>
@@ -369,13 +362,13 @@
                     Explora los principales estilos de diseño interior que Habitta puede ayudarte a personalizar según tu esencia.
                 </p>
             </div>
-            
+
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12">
                 <!-- Style 1 - Industrial -->
                 <div class="style-card bg-white rounded-lg overflow-hidden shadow-md">
                     <div class="h-64 overflow-hidden">
-                        <img src="https://images.unsplash.com/photo-1493809842364-78817add7ffb?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1740&q=80" 
-                             alt="Estilo Industrial" 
+                        <img loading="lazy" src="https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&amp;fit=crop&amp;w=1400&amp;q=70"
+                             alt="Estilo Industrial"
                              class="w-full h-full object-cover">
                     </div>
                     <div class="p-6">
@@ -391,17 +384,15 @@
                             <span class="style-tag bg-gray-100 text-gray-800 px-3 py-1 rounded-full text-sm">Paleta neutra</span>
                             <span class="style-tag bg-gray-100 text-gray-800 px-3 py-1 rounded-full text-sm">Muebles robustos</span>
                         </div>
-                        <a href="estilo-industrial.html" class="inline-block bg-gray-900 text-white px-6 py-2 rounded-full font-medium hover:bg-gray-800 transition">
-                            Explorar Estilo Industrial
-                        </a>
+                        <a href="https://wa.me/573123033863?text=Hola%20Habitta%2C%20me%20gusta%20el%20estilo%20Industrial%20y%20quiero%20cotizar." data-lead="estilo-industrial" class="inline-block bg-gray-900 text-white px-6 py-2 rounded-full font-medium hover:bg-gray-800 transition">Quiero este estilo</a>
                     </div>
                 </div>
-                
+
                 <!-- Style 2 - Contemporáneo -->
                 <div class="style-card bg-white rounded-lg overflow-hidden shadow-md">
                     <div class="h-64 overflow-hidden">
-                        <img src="https://images.unsplash.com/photo-1600121848594-d8644e57abab?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1740&q=80" 
-                             alt="Estilo Contemporáneo" 
+                        <img loading="lazy" src="https://images.unsplash.com/photo-1600121848594-d8644e57abab?auto=format&amp;fit=crop&amp;w=1400&amp;q=70"
+                             alt="Estilo Contemporáneo"
                              class="w-full h-full object-cover">
                     </div>
                     <div class="p-6">
@@ -417,17 +408,15 @@
                             <span class="style-tag bg-gray-100 text-gray-800 px-3 py-1 rounded-full text-sm">Materiales mixtos</span>
                             <span class="style-tag bg-gray-100 text-gray-800 px-3 py-1 rounded-full text-sm">Toques de color</span>
                         </div>
-                        <a href="estilo-contemporaneo.html" class="inline-block bg-gray-900 text-white px-6 py-2 rounded-full font-medium hover:bg-gray-800 transition">
-                            Explorar Estilo Contemporáneo
-                        </a>
+                        <a href="https://wa.me/573123033863?text=Hola%20Habitta%2C%20me%20gusta%20el%20estilo%20Contempor%C3%A1neo%20y%20quiero%20cotizar." data-lead="estilo-contemporaneo" class="inline-block bg-gray-900 text-white px-6 py-2 rounded-full font-medium hover:bg-gray-800 transition">Quiero este estilo</a>
                     </div>
                 </div>
-                
+
                 <!-- Style 3 - Nórdico/Escandinavo -->
                 <div class="style-card bg-white rounded-lg overflow-hidden shadow-md">
                     <div class="h-64 overflow-hidden">
-                        <img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1738&q=80" 
-                             alt="Estilo Nórdico/Escandinavo" 
+                        <img loading="lazy" src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&amp;fit=crop&amp;w=1400&amp;q=70"
+                             alt="Estilo Nórdico/Escandinavo"
                              class="w-full h-full object-cover">
                     </div>
                     <div class="p-6">
@@ -443,17 +432,15 @@
                             <span class="style-tag bg-gray-100 text-gray-800 px-3 py-1 rounded-full text-sm">Minimalismo funcional</span>
                             <span class="style-tag bg-gray-100 text-gray-800 px-3 py-1 rounded-full text-sm">Hygge</span>
                         </div>
-                        <a href="estilo-nordico.html" class="inline-block bg-gray-900 text-white px-6 py-2 rounded-full font-medium hover:bg-gray-800 transition">
-                            Explorar Estilo Nórdico
-                        </a>
+                        <a href="https://wa.me/573123033863?text=Hola%20Habitta%2C%20me%20gusta%20el%20estilo%20N%C3%B3rdico%20y%20quiero%20cotizar." data-lead="estilo-nordico" class="inline-block bg-gray-900 text-white px-6 py-2 rounded-full font-medium hover:bg-gray-800 transition">Quiero este estilo</a>
                     </div>
                 </div>
-                
+
                 <!-- Style 4 - Minimalista -->
                 <div class="style-card bg-white rounded-lg overflow-hidden shadow-md">
                     <div class="h-64 overflow-hidden">
-                        <img src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1740&q=80" 
-                             alt="Estilo Minimalista" 
+                        <img loading="lazy" src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&amp;fit=crop&amp;w=1400&amp;q=70"
+                             alt="Estilo Minimalista"
                              class="w-full h-full object-cover">
                     </div>
                     <div class="p-6">
@@ -469,17 +456,15 @@
                             <span class="style-tag bg-gray-100 text-gray-800 px-3 py-1 rounded-full text-sm">Mobiliario esencial</span>
                             <span class="style-tag bg-gray-100 text-gray-800 px-3 py-1 rounded-full text-sm">Calma visual</span>
                         </div>
-                        <a href="estilo-minimalista.html" class="inline-block bg-gray-900 text-white px-6 py-2 rounded-full font-medium hover:bg-gray-800 transition">
-                            Explorar Estilo Minimalista
-                        </a>
+                        <a href="https://wa.me/573123033863?text=Hola%20Habitta%2C%20me%20gusta%20el%20estilo%20Minimalista%20y%20quiero%20cotizar." data-lead="estilo-minimalista" class="inline-block bg-gray-900 text-white px-6 py-2 rounded-full font-medium hover:bg-gray-800 transition">Quiero este estilo</a>
                     </div>
                 </div>
-                
+
                 <!-- Style 5 - Cálido/Acogedor -->
                 <div class="style-card bg-white rounded-lg overflow-hidden shadow-md">
                     <div class="h-64 overflow-hidden">
-                        <img src="https://images.unsplash.com/photo-1600121848594-d8644e57abab?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1740&q=80" 
-                             alt="Estilo Cálido/Acogedor" 
+                        <img loading="lazy" src="https://images.unsplash.com/photo-1600121848594-d8644e57abab?auto=format&amp;fit=crop&amp;w=1400&amp;q=70"
+                             alt="Estilo Cálido/Acogedor"
                              class="w-full h-full object-cover">
                     </div>
                     <div class="p-6">
@@ -495,12 +480,10 @@
                             <span class="style-tag bg-gray-100 text-gray-800 px-3 py-1 rounded-full text-sm">Iluminación íntima</span>
                             <span class="style-tag bg-gray-100 text-gray-800 px-3 py-1 rounded-full text-sm">Objetos con historia</span>
                         </div>
-                        <a href="estilo-calido.html" class="inline-block bg-gray-900 text-white px-6 py-2 rounded-full font-medium hover:bg-gray-800 transition">
-                            Explorar Estilo Cálido
-                        </a>
+                        <a href="https://wa.me/573123033863?text=Hola%20Habitta%2C%20me%20gusta%20el%20estilo%20C%C3%A1lido%20y%20quiero%20cotizar." data-lead="estilo-calido" class="inline-block bg-gray-900 text-white px-6 py-2 rounded-full font-medium hover:bg-gray-800 transition">Quiero este estilo</a>
                     </div>
                 </div>
-                
+
                 <!-- Style 6 - Coming Soon -->
                 <div class="style-card bg-white rounded-lg overflow-hidden shadow-md">
                     <div class="h-64 bg-gray-100 flex items-center justify-center">
@@ -514,7 +497,7 @@
                             <p class="text-gray-600 mb-4">
                                 Trabajamos con una amplia variedad de estilos. Cuéntanos sobre tu visión y crearemos un espacio que sea auténticamente tuyo.
                             </p>
-                            <a href="contacto.html" class="inline-block bg-olive text-white px-6 py-2 rounded-full font-medium hover-bg-olive transition">
+                            <a href="#contacto" class="inline-block bg-olive text-white px-6 py-2 rounded-full font-medium hover-bg-olive transition">
                                 Habla con Nuestros Diseñadores
                             </a>
                         </div>
@@ -535,14 +518,14 @@
                     No siempre hay que adherirse estrictamente a un solo estilo. Podemos ayudarte a fusionar elementos de diferentes estilos para crear un espacio verdaderamente personalizado.
                 </p>
             </div>
-            
+
             <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
                 <div>
-                    <img src="https://images.unsplash.com/photo-1616486338815-3e8d56d7a7a3?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1740&q=80" 
-                         alt="Fusión de estilos" 
+                    <img loading="lazy" src="https://images.unsplash.com/photo-1600585152220-90363fe7e115?auto=format&amp;fit=crop&amp;w=1400&amp;q=70"
+                         alt="Fusión de estilos"
                          class="w-full rounded-lg shadow-lg">
                 </div>
-                
+
                 <div>
                     <h3 class="heading-font text-2xl font-bold text-gray-800 mb-4">
                         Combinando lo Mejor de Cada Estilo
@@ -550,7 +533,7 @@
                     <p class="text-gray-600 mb-6">
                         ¿Te gusta la limpieza del minimalismo pero también el confort del estilo cálido? ¿O quizás la autenticidad del industrial con la luminosidad del nórdico? En Habitta entendemos que tu estilo puede ser una mezcla armoniosa de diferentes influencias.
                     </p>
-                    
+
                     <div class="mb-6">
                         <h4 class="heading-font text-xl font-bold text-gray-800 mb-3 flex items-center">
                             <i class="fas fa-check-circle text-olive mr-3"></i>
@@ -560,206 +543,83 @@
                             Identificamos un hilo conductor (color, material o elemento arquitectónico) que unifique los diferentes estilos. Creamos equilibrio manteniendo una proporción 80/20 entre el estilo dominante y los toques secundarios.
                         </p>
                     </div>
-                    
+
                     <div class="bg-gray-50 p-6 rounded-lg">
                         <h4 class="heading-font text-xl font-bold text-gray-800 mb-3">
-                            Ejemplo de Fusión Exitosa
+                            Un ejemplo de fusión
                         </h4>
                         <p class="text-gray-600 mb-4">
                             <strong>Industrial-Nórdico:</strong> Estructuras metálicas y concreto combinados con maderas claras y textiles naturales. Iluminación industrial con muebles de líneas nórdicas.
                         </p>
-                        <a href="proyectos.html" class="text-olive font-medium hover:underline">
-                            Ver proyecto completo <i class="fas fa-arrow-right ml-1"></i>
-                        </a>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Personalized Advice Section -->
-    <section class="py-16 md:py-24 bg-terracota text-white">
-        <div class="container mx-auto px-6 text-center">
-            <h2 class="heading-font text-3xl md:text-4xl font-bold mb-6">
-                ¿Listo para Imprimir Tu Sello Personal en Cada Rincón?
-            </h2>
-            <p class="text-xl mb-8 max-w-2xl mx-auto">
-                Agenda una asesoría con nuestros expertos en diseño para definir y materializar el estilo perfecto para tu proyecto.
-            </p>
-            
-            <div class="max-w-md mx-auto bg-white rounded-lg shadow-lg p-8 text-gray-800">
-                <h3 class="heading-font text-xl font-bold mb-6 text-center">
-                    Agenda Tu Asesoría de Estilo
-                </h3>
-                <form>
-                    <div class="mb-4">
-                        <input type="text" placeholder="Nombre completo" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-olive focus:border-transparent">
+    <!-- CTA Section -->
+    <section id="contacto" class="py-16 md:py-24 bg-olive">
+        <div class="container mx-auto px-6">
+            <div class="max-w-3xl mx-auto text-center">
+                <h2 class="heading-font text-3xl md:text-4xl font-bold text-white mb-4">¿Ya sabes qué estilo quieres?</h2>
+                <p class="text-lg text-white mb-8">Llena estos datos y te abrimos WhatsApp con el mensaje listo. Solo tienes que enviarlo.</p>
+                <form class="lead-form bg-white rounded-xl p-6 md:p-8 shadow-lg grid grid-cols-1 md:grid-cols-2 gap-6 text-left">
+                    <div><label for="nombre" class="block text-gray-800 font-medium mb-2 text-left">Tu nombre</label><input type="text" id="nombre" name="nombre" autocomplete="name" required class="w-full px-4 py-3 border border-gray-300 rounded-lg bg-white text-gray-800"></div>
+                    <div><label for="servicio" class="block text-gray-800 font-medium mb-2 text-left">¿Qué necesitas?</label><select id="servicio" name="servicio" required class="w-full px-4 py-3 border border-gray-300 rounded-lg bg-white text-gray-800"><option value="">Selecciona una opción</option><option>Remodelación</option><option>Acabados VIS u obra gris</option><option selected>Diseño interior</option><option>Cocina, clósets o carpintería</option><option>Construcción</option><option>Otro</option></select></div>
+                    <div><label for="ubicacion" class="block text-gray-800 font-medium mb-2 text-left">Barrio o municipio</label><input type="text" id="ubicacion" name="ubicacion" required placeholder="Ej.: Suba, Mosquera, Chía" class="w-full px-4 py-3 border border-gray-300 rounded-lg bg-white text-gray-800"></div>
+                    <div><label for="area" class="block text-gray-800 font-medium mb-2 text-left">Área aproximada en m² (opcional)</label><input type="text" id="area" name="area" inputmode="numeric" class="w-full px-4 py-3 border border-gray-300 rounded-lg bg-white text-gray-800"></div>
+                    <div class="md:col-span-2"><label for="inicio" class="block text-gray-800 font-medium mb-2 text-left">¿Cuándo quieres empezar?</label><select id="inicio" name="inicio" class="w-full px-4 py-3 border border-gray-300 rounded-lg bg-white text-gray-800"><option>Lo antes posible</option><option>En 1 a 3 meses</option><option>En más de 3 meses</option><option>Apenas estoy averiguando</option></select></div>
+                    <div class="md:col-span-2"><label for="mensaje" class="block text-gray-800 font-medium mb-2 text-left">Cuéntanos un poco más (opcional)</label><textarea id="mensaje" name="mensaje" rows="3" class="w-full px-4 py-3 border border-gray-300 rounded-lg bg-white text-gray-800"></textarea></div>
+                    <div class="md:col-span-2">
+                        <button type="submit" class="w-full bg-terracota text-white px-6 py-4 rounded-full font-medium hover-bg-terracota transition"><i class="fab fa-whatsapp mr-2"></i>Continuar en WhatsApp</button>
+                        <p class="form-status text-gray-600 text-sm mt-4 text-center" role="status">Esta página no guarda tus datos. Consulta la <a href="privacidad.html" class="underline">política de datos</a>.</p>
                     </div>
-                    <div class="mb-4">
-                        <input type="email" placeholder="Correo electrónico" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-olive focus:border-transparent">
-                    </div>
-                    <div class="mb-4">
-                        <input type="tel" placeholder="Teléfono" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-olive focus:border-transparent">
-                    </div>
-                    <div class="mb-4">
-                        <select class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-olive focus:border-transparent">
-                            <option value="">Tipo de proyecto</option>
-                            <option value="casa">Casa</option>
-                            <option value="apartamento">Apartamento</option>
-                            <option value="oficina">Oficina</option>
-                            <option value="local">Local Comercial</option>
-                            <option value="otro">Otro</option>
-                        </select>
-                    </div>
-                    <div class="mb-4">
-                        <textarea rows="3" placeholder="Cuéntanos sobre tu proyecto y estilo preferido" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-olive focus:border-transparent"></textarea>
-                    </div>
-                    <button type="submit" class="w-full bg-olive text-white px-6 py-3 rounded-lg font-medium hover-bg-olive transition">
-                        Solicitar Asesoría
-                    </button>
                 </form>
-            </div>
-            
-            <div class="mt-12 flex flex-col md:flex-row justify-center items-center space-y-4 md:space-y-0 md:space-x-8">
-                <div class="flex items-center">
-                    <i class="fas fa-phone-alt text-xl mr-3"></i>
-                    <a href="tel:+573001234567" class="text-white hover:underline">+57 300 123 4567</a>
-                </div>
-                <div class="flex items-center">
-                    <i class="fas fa-envelope text-xl mr-3"></i>
-                    <a href="mailto:diseno@habitta.co" class="text-white hover:underline">diseno@habitta.co</a>
-                </div>
-                <div class="flex items-center">
-                    <i class="fab fa-whatsapp text-xl mr-3"></i>
-                    <a href="https://wa.me/573001234567" class="text-white hover:underline">Escríbenos por WhatsApp</a>
-                </div>
+                <p class="text-white mt-6">¿Prefieres hablar? Llámanos al <a href="tel:+573123033863" data-lead="telefono" class="font-bold underline">+57 312 303 3863</a></p>
             </div>
         </div>
     </section>
 
     <!-- Footer -->
-    <footer class="bg-gray-900 text-white py-12">
+    <footer class="bg-gray-900 text-white pt-12 pb-24 md:pb-12">
         <div class="container mx-auto px-6">
             <div class="grid grid-cols-1 md:grid-cols-4 gap-12">
                 <div>
-                    <img src="https://via.placeholder.com/150x50?text=Habitta" alt="Habitta Logo" class="h-10 mb-6">
-                    <p class="text-gray-400 mb-4">
-                        Co-creamos espacios con alma, fusionando estética, funcionalidad y tu propósito vital.
-                    </p>
-                    <div class="flex space-x-4">
-                        <a href="#" class="text-gray-400 hover:text-white transition">
-                            <i class="fab fa-facebook-f"></i>
-                        </a>
-                        <a href="#" class="text-gray-400 hover:text-white transition">
-                            <i class="fab fa-instagram"></i>
-                        </a>
-                        <a href="#" class="text-gray-400 hover:text-white transition">
-                            <i class="fab fa-linkedin-in"></i>
-                        </a>
-                        <a href="#" class="text-gray-400 hover:text-white transition">
-                            <i class="fab fa-pinterest-p"></i>
-                        </a>
-                    </div>
+                    <span class="heading-font text-2xl font-bold text-white">Habitta<span class="text-terracota">.</span></span>
+                    <p class="text-gray-400 mt-4">Diseño interior, remodelación y acabados en Bogotá y la Sabana.</p>
                 </div>
-                
                 <div>
                     <h3 class="heading-font text-lg font-bold mb-6">Servicios</h3>
                     <ul class="space-y-3">
-                        <li><a href="servicio-diseno.html" class="text-gray-400 hover:text-white transition">Diseño Interior</a></li>
-                        <li><a href="servicio-remodelacion.html" class="text-gray-400 hover:text-white transition">Remodelación</a></li>
-                        <li><a href="servicio-construccion.html" class="text-gray-400 hover:text-white transition">Construcción</a></li>
-                        <li><a href="servicios.html" class="text-gray-400 hover:text-white transition">Acabados</a></li>
-                        <li><a href="servicios.html" class="text-gray-400 hover:text-white transition">Proyectos VIS</a></li>
+                        <li><a href="remodelacion-adecuacion.html" class="text-gray-400 hover:text-white transition">Remodelación</a></li>
+                        <li><a href="adecuacion-vis-vip.html" class="text-gray-400 hover:text-white transition">Acabados VIS y obra gris</a></li>
+                        <li><a href="diseno-interior.html" class="text-gray-400 hover:text-white transition">Diseño interior</a></li>
+                        <li><a href="construccion.html" class="text-gray-400 hover:text-white transition">Construcción</a></li>
                     </ul>
                 </div>
-                
                 <div>
-                    <h3 class="heading-font text-lg font-bold mb-6">Estilos</h3>
+                    <h3 class="heading-font text-lg font-bold mb-6">Habitta</h3>
                     <ul class="space-y-3">
-                        <li><a href="estilo-industrial.html" class="text-gray-400 hover:text-white transition">Industrial</a></li>
-                        <li><a href="estilo-contemporaneo.html" class="text-gray-400 hover:text-white transition">Contemporáneo</a></li>
-                        <li><a href="estilo-nordico.html" class="text-gray-400 hover:text-white transition">Nórdico</a></li>
-                        <li><a href="estilo-minimalista.html" class="text-gray-400 hover:text-white transition">Minimalista</a></li>
-                        <li><a href="estilo-calido.html" class="text-gray-400 hover:text-white transition">Cálido/Acogedor</a></li>
+                        <li><a href="nosotros.html" class="text-gray-400 hover:text-white transition">Nosotros</a></li>
+                        <li><a href="estilos.html" class="text-gray-400 hover:text-white transition">Guía de estilos</a></li>
+                        <li><a href="contacto.html" class="text-gray-400 hover:text-white transition">Contacto</a></li>
+                        <li><a href="privacidad.html" class="text-gray-400 hover:text-white transition">Política de datos</a></li>
                     </ul>
                 </div>
-                
                 <div>
                     <h3 class="heading-font text-lg font-bold mb-6">Contacto</h3>
                     <ul class="space-y-3 text-gray-400">
-                        <li class="flex items-start">
-                            <i class="fas fa-map-marker-alt mt-1 mr-3 text-olive"></i>
-                            <span>Calle 123 #45-67, Bogotá, Colombia</span>
-                        </li>
-                        <li class="flex items-center">
-                            <i class="fas fa-phone-alt mr-3 text-olive"></i>
-                            <a href="tel:+573001234567" class="hover:text-white transition">+57 300 123 4567</a>
-                        </li>
-                        <li class="flex items-center">
-                            <i class="fas fa-envelope mr-3 text-olive"></i>
-                            <a href="mailto:hola@habitta.co" class="hover:text-white transition">hola@habitta.co</a>
-                        </li>
-                        <li class="flex items-center">
-                            <i class="fas fa-clock mr-3 text-olive"></i>
-                            <span>Lun-Vie: 9am - 6pm</span>
-                        </li>
+                        <li><i class="fas fa-phone-alt mr-3"></i><a href="tel:+573123033863" data-lead="telefono" class="hover:text-white transition">+57 312 303 3863</a></li>
+                        <li><i class="fab fa-whatsapp mr-3"></i><a href="https://wa.me/573123033863?text=Hola%20Habitta%2C%20quiero%20cotizar%20un%20proyecto." data-lead="footer" class="hover:text-white transition">WhatsApp</a></li>
+                        <li><i class="fas fa-map-marker-alt mr-3"></i>Bogotá y la Sabana</li>
                     </ul>
                 </div>
             </div>
-            
-            <div class="border-t border-gray-800 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center">
-                <p class="text-gray-500 text-sm mb-4 md:mb-0">
-                    &copy; 2023 Habitta. Todos los derechos reservados.
-                </p>
-                <div class="flex space-x-6">
-                    <a href="#" class="text-gray-500 hover:text-white text-sm transition">Política de Privacidad</a>
-                    <a href="#" class="text-gray-500 hover:text-white text-sm transition">Términos y Condiciones</a>
-                    <a href="#" class="text-gray-500 hover:text-white text-sm transition">Mapa del Sitio</a>
-                </div>
-            </div>
+            <p class="border-t border-gray-800 mt-12 pt-8 text-gray-400 text-sm">&copy; 2026 Habitta, una marca de High Insight SAS.</p>
         </div>
     </footer>
 
-    <script>
-        // Mobile menu functionality
-        const openMenu = document.getElementById('openMenu');
-        const closeMenu = document.getElementById('closeMenu');
-        const mobileMenu = document.getElementById('mobileMenu');
-        
-        openMenu.addEventListener('click', () => {
-            mobileMenu.classList.remove('menu-closed');
-            mobileMenu.classList.add('menu-open');
-            document.body.style.overflow = 'hidden';
-        });
-        
-        closeMenu.addEventListener('click', () => {
-            mobileMenu.classList.remove('menu-open');
-            mobileMenu.classList.add('menu-closed');
-            document.body.style.overflow = 'auto';
-        });
-        
-        // FAQ Accordion
-        const accordionToggles = document.querySelectorAll('.accordion-toggle');
-        
-        accordionToggles.forEach(toggle => {
-            toggle.addEventListener('click', function() {
-                const content = this.nextElementSibling;
-                const icon = this.querySelector('i');
-                
-                content.classList.toggle('active');
-                icon.classList.toggle('rotate-180');
-            });
-        });
-        
-        // Add shadow to header on scroll
-        window.addEventListener('scroll', () => {
-            const header = document.querySelector('header');
-            if (window.scrollY > 50) {
-                header.classList.add('shadow-lg');
-            } else {
-                header.classList.remove('shadow-lg');
-            }
-        });
-    </script>
+    <a href="https://wa.me/573123033863?text=Hola%20Habitta%2C%20quiero%20cotizar%20un%20proyecto." data-lead="flotante" class="wa-float" aria-label="Escríbenos por WhatsApp"><i class="fab fa-whatsapp"></i><span>Cotizar</span></a>
+    <script src="assets/site.js" defer></script>
 </body>
 </html>

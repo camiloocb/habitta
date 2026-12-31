@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+    <base href="/">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página no encontrada | Habitta</title>
+    <meta name="description" content="La página que buscas no existe.">
+    <meta name="robots" content="noindex">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_CO">
+    <meta property="og:site_name" content="Habitta">
+    <meta property="og:title" content="Página no encontrada | Habitta">
+    <meta property="og:description" content="La página que buscas no existe.">
+    <meta property="og:url" content="https://www.habitta.com.co/404.html">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&amp;fit=crop&amp;w=1200&amp;h=630&amp;q=80">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&amp;family=Playfair+Display:wght@600;700&amp;display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/tailwind.css">
+    <style>
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        .heading-font {
+            font-family: 'Playfair Display', serif;
+        }
+
+        .hero-overlay {
+            background: rgba(0, 0, 0, 0.3);
+            background: linear-gradient(90deg, rgba(0, 0, 0, 0.5) 0%, rgba(0, 0, 0, 0.2) 100%);
+        }
+
+        .text-olive {
+            color: #5a7a1e;
+        }
+
+        .bg-olive {
+            background-color: #5a7a1e;
+        }
+
+        .border-olive {
+            border-color: #5a7a1e;
+        }
+
+        .hover-bg-olive:hover {
+            background-color: #4a6518;
+        }
+
+        .text-terracota {
+            color: #b9523b;
+        }
+
+        .bg-terracota {
+            background-color: #b9523b;
+        }
+
+        .hover-bg-terracota:hover {
+            background-color: #9f4430;
+        }
+
+        .text-taupe {
+            color: #b8a99a;
+        }
+
+        .bg-taupe {
+            background-color: #b8a99a;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+
+        .service-card {
+            transition: all 0.3s ease;
+        }
+
+        .menu-open {
+            transform: translateX(0);
+        }
+
+        .menu-closed {
+            transform: translateX(100%);
+        }
+
+        .transition-slow {
+            transition: all 0.5s ease;
+        }
+    </style>
+    <link rel="stylesheet" href="assets/site.css">
+</head>
+<body class="bg-white text-gray-800">
+    <!-- Mobile Menu -->
+    <div id="mobileMenu" class="fixed inset-0 z-50 bg-white w-full h-full menu-closed transition-slow" aria-hidden="true">
+        <div class="container mx-auto px-6 py-8">
+            <div class="flex justify-between items-center mb-12">
+                <span class="heading-font text-2xl font-bold text-gray-900">Habitta<span class="text-terracota">.</span></span>
+                <button id="closeMenu" class="text-gray-800 text-2xl" aria-label="Cerrar menú"><i class="fas fa-times"></i></button>
+            </div>
+            <nav class="flex flex-col space-y-6">
+                <a href="index.html" class="text-gray-800 text-xl font-medium">Inicio</a>
+                <a href="servicios.html" class="text-gray-800 text-xl font-medium">Servicios</a>
+                <a href="estilos.html" class="text-gray-800 text-xl font-medium">Estilos</a>
+                <a href="nosotros.html" class="text-gray-800 text-xl font-medium">Nosotros</a>
+                <a href="contacto.html" class="text-gray-800 text-xl font-medium">Contacto</a>
+            </nav>
+            <a href="https://wa.me/573123033863?text=Hola%20Habitta%2C%20quiero%20cotizar%20un%20proyecto." data-lead="menu" class="mt-12 inline-block bg-olive text-white px-6 py-3 rounded-full font-medium hover-bg-olive">Cotizar por WhatsApp</a>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="sticky top-0 z-40 bg-white shadow-sm">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex justify-between items-center">
+                <a href="index.html" aria-label="Habitta, inicio"><span class="heading-font text-2xl font-bold text-gray-900">Habitta<span class="text-terracota">.</span></span></a>
+                <nav class="hidden md:flex space-x-8">
+                    <a href="index.html" class="text-gray-800 hover:text-olive transition">Inicio</a>
+                    <a href="servicios.html" class="text-gray-800 hover:text-olive transition">Servicios</a>
+                    <a href="estilos.html" class="text-gray-800 hover:text-olive transition">Estilos</a>
+                    <a href="nosotros.html" class="text-gray-800 hover:text-olive transition">Nosotros</a>
+                    <a href="contacto.html" class="text-gray-800 hover:text-olive transition">Contacto</a>
+                </nav>
+                <a href="https://wa.me/573123033863?text=Hola%20Habitta%2C%20quiero%20cotizar%20un%20proyecto." data-lead="header" class="hidden md:inline-block bg-olive text-white px-6 py-2 rounded-full font-medium hover-bg-olive transition">Cotizar</a>
+                <button id="openMenu" class="md:hidden text-gray-800 text-xl" aria-label="Abrir menú"><i class="fas fa-bars"></i></button>
+            </div>
+        </div>
+    </header>
+    <section class="py-16 md:py-24">
+        <div class="container mx-auto px-6 max-w-3xl">
+            <h1 class="heading-font text-3xl md:text-4xl font-bold text-gray-800 mb-8">Esta página no existe</h1>
+            <div class="space-y-6 text-gray-600"><p>Puede que el enlace haya cambiado.</p><p><a href="index.html" class="text-olive font-medium underline">Volver al inicio</a> o <a href="servicios.html" class="text-olive font-medium underline">ver los servicios</a>.</p></div>
+        </div>
+    </section>
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white pt-12 pb-24 md:pb-12">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12">
+                <div>
+                    <span class="heading-font text-2xl font-bold text-white">Habitta<span class="text-terracota">.</span></span>
+                    <p class="text-gray-400 mt-4">Diseño interior, remodelación y acabados en Bogotá y la Sabana.</p>
+                </div>
+                <div>
+                    <h3 class="heading-font text-lg font-bold mb-6">Servicios</h3>
+                    <ul class="space-y-3">
+                        <li><a href="remodelacion-adecuacion.html" class="text-gray-400 hover:text-white transition">Remodelación</a></li>
+                        <li><a href="adecuacion-vis-vip.html" class="text-gray-400 hover:text-white transition">Acabados VIS y obra gris</a></li>
+                        <li><a href="diseno-interior.html" class="text-gray-400 hover:text-white transition">Diseño interior</a></li>
+                        <li><a href="construccion.html" class="text-gray-400 hover:text-white transition">Construcción</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="heading-font text-lg font-bold mb-6">Habitta</h3>
+                    <ul class="space-y-3">
+                        <li><a href="nosotros.html" class="text-gray-400 hover:text-white transition">Nosotros</a></li>
+                        <li><a href="estilos.html" class="text-gray-400 hover:text-white transition">Guía de estilos</a></li>
+                        <li><a href="contacto.html" class="text-gray-400 hover:text-white transition">Contacto</a></li>
+                        <li><a href="privacidad.html" class="text-gray-400 hover:text-white transition">Política de datos</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="heading-font text-lg font-bold mb-6">Contacto</h3>
+                    <ul class="space-y-3 text-gray-400">
+                        <li><i class="fas fa-phone-alt mr-3"></i><a href="tel:+573123033863" data-lead="telefono" class="hover:text-white transition">+57 312 303 3863</a></li>
+                        <li><i class="fab fa-whatsapp mr-3"></i><a href="https://wa.me/573123033863?text=Hola%20Habitta%2C%20quiero%20cotizar%20un%20proyecto." data-lead="footer" class="hover:text-white transition">WhatsApp</a></li>
+                        <li><i class="fas fa-map-marker-alt mr-3"></i>Bogotá y la Sabana</li>
+                    </ul>
+                </div>
+            </div>
+            <p class="border-t border-gray-800 mt-12 pt-8 text-gray-400 text-sm">&copy; 2026 Habitta, una marca de High Insight SAS.</p>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/573123033863?text=Hola%20Habitta%2C%20quiero%20cotizar%20un%20proyecto." data-lead="flotante" class="wa-float" aria-label="Escríbenos por WhatsApp"><i class="fab fa-whatsapp"></i><span>Cotizar</span></a>
+    <script src="assets/site.js" defer></script>
+</body>
+</html>
